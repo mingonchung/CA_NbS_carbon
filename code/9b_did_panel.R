@@ -48,10 +48,16 @@
 ### signed and are non-log only, which is a property of the outcome and lives
 ### in the registry rather than in a column name.
 ###
+### RESTRATIFY, minor revision 2026-11-07
+###
+### Copies the class stratum from the restratified 9a units into the existing
+### thinning panels. No carbon is read. See the RESTRATIFY section.
+###
 ### Usage
-###   Rscript 9b_did_panel.R tasks     print the array and exit
-###   Rscript 9b_did_panel.R           run one array task
-###   Rscript 9b_did_panel.R archive   copy completed output to /projects
+###   Rscript 9b_did_panel.R tasks        print the array and exit
+###   Rscript 9b_did_panel.R              run one array task
+###   Rscript 9b_did_panel.R restratify   thinning panels, class stratum
+###   Rscript 9b_did_panel.R archive      copy completed output to /projects
 ###
 ###   CA_OVERWRITE=1                   rebuild panels that already exist
 
@@ -69,7 +75,9 @@ suppressPackageStartupMessages({
 })
 
 args <- commandArgs(trailingOnly = TRUE)
-mode <- if (length(args) && args[1] %in% c("tasks", "archive")) args[1] else "run"
+mode <- if (length(args) && args[1] %in% c("tasks", "archive", "restratify")) {
+  args[1]
+} else "run"
 OVERWRITE <- "overwrite" %in% args || nzchar(Sys.getenv("CA_OVERWRITE"))
 
 TASKS <- ca_did_tasks()
@@ -87,6 +95,77 @@ if (mode == "archive") {
   ca_persist(ca_did_dir(), "did_panel", subdir = "work")
   quit(save = "no")
 }
+
+
+# ---------------------------------------------------------------------------
+# RESTRATIFY, minor revision 2026-11-07
+# ---------------------------------------------------------------------------
+# Copies the class stratum written by 9a_did_units.R restratify into every
+# existing panel of the thinning pairings, keyed on unit_id. No carbon is read
+# and nothing else in the panel changes, so the outcome values, years, and
+# manifest rows stay those of Revision 1. Reads the scratch panel, or the
+# /projects copy when scratch has been purged, and writes to the manifest path.
+
+if (mode == "restratify") {
+
+  # Materialise columns on read. Arrow's ALTREP vectors crashed the garbage
+  # collector on the third panel at 16 GB ("cannot get ALTVEC DATAPTR during
+  # GC", 2026-11-07). Run as a batch job at 64 GB (9b_did_panel.sub with
+  # CA_MODE=restratify). A rerun is safe: panels already relabelled are
+  # rewritten with the same stratum.
+  options(arrow.use_altrep = FALSE)
+
+  mpath <- ca_did_manifest_path()
+  if (!file.exists(mpath)) stop("Missing ", mpath)
+  man <- utils::read.csv(mpath, stringsAsFactors = FALSE)
+  thin_pr <- ca_pairings$pairing[ca_pairings$arm == "thin"]
+  man <- man[man$pairing %in% thin_pr, , drop = FALSE]
+  if (!nrow(man)) stop("No thinning panels in the manifest.")
+
+  for (pr in thin_pr) {
+    u <- as.data.frame(dplyr::collect(dplyr::select(
+      arrow::open_dataset(ca_did_units_path(pr)), unit_id, stratum, treat)))
+    u$stratum <- as.character(u$stratum)
+    if (!all(u$stratum[!is.na(u$stratum)] %in% ca_thin_class_label)) {
+      stop(pr, " units still carry intensity strata. Run ",
+           "9a_did_units.R restratify first.")
+    }
+
+    for (i in which(man$pairing == pr)) {
+      dst <- man$path[i]
+      src <- dst
+      if (!file.exists(src)) {
+        src <- sub(ca_paths$scratch, ca_paths$archive, dst, fixed = TRUE)
+      }
+      if (!file.exists(src)) stop("Panel absent on scratch and /projects: ", dst)
+
+      d <- as.data.frame(arrow::read_parquet(src))
+      k <- match(d$unit_id, u$unit_id)
+      if (anyNA(k)) stop(basename(src), ": unit_id absent from the units file")
+      d$stratum <- factor(u$stratum[k])
+
+      dir.create(dirname(dst), recursive = TRUE, showWarnings = FALSE)
+      tmp <- paste0(dst, ".tmp")
+      arrow::write_parquet(arrow::as_arrow_table(d), tmp,
+                           compression = ca_io$compression)
+      file.rename(tmp, dst)
+
+      n_tr <- table(as.character(d$stratum[d$treat == 1L &
+                                           !duplicated(d$unit_id)]),
+                    useNA = "ifany")
+      ca_log(pr, " ", man$outcome[i], ": ", format(nrow(d), big.mark = ","),
+             " rows, treated units by stratum ",
+             paste(names(n_tr), n_tr, collapse = ", "),
+             if (src != dst) "  (read from /projects)" else "")
+      rm(d, k); ca_gc()
+    }
+  }
+
+  ca_stamp("9b_did_panel_restratify")
+  ca_log("Stage 9b restratify complete.")
+  quit(save = "no")
+}
+
 
 task <- ca_task_id()
 if (is.na(task) || task < 1L || task > nrow(TASKS)) {

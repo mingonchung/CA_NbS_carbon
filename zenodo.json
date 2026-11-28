@@ -1,8 +1,8 @@
 {
-  "title": "Code and derived data for: Promoting long-term carbon durability in fire-prone forests requires reducing stocks",
+  "title": "Code and derived data for: Protecting carbon stocks does not sustain carbon additionality in fire-prone forests",
   "upload_type": "software",
-  "version": "2.0.0",
-  "description": "<p>Statistical matching and staggered difference-in-differences pipeline (stages 1 to 10) estimating carbon additionality and durability of protected areas, forest offsets, wildfire, and forest thinning in California forests, 1985 to 2025, at 30 m resolution. Includes input tables, data-derived decisions, matching balance, and all ATT estimates. Version 2.0.0 reproduces the revised manuscript submitted to Global Change Biology.</p>",
+  "version": "2.1.0",
+  "description": "<p>Statistical matching and staggered difference-in-differences pipeline (stages 1 to 10, and stage 11a for the Figure 1 and Figure S1 tables) estimating carbon additionality and durability of protected areas, forest offsets, forest management (thinning and clearcutting), and wildfire in California forests, 1990 to 2025, at 30 m resolution. Includes input tables, data-derived decisions, matching balance, and all ATT estimates. Version 2.1.0 reproduces Revision 2 of the manuscript submitted to Global Change Biology. Version 2.0.0 reproduces Revision 1.</p>",
   "creators": [
     {"name": "Chung, Min Gon", "affiliation": "Cooperative Institute for Research in Environmental Sciences, University of Colorado Boulder"},
     {"name": "Goulden, Michael L."},
@@ -21,6 +21,7 @@
     "carbon additionality",
     "wildfire",
     "forest thinning",
+    "clearcutting",
     "protected areas",
     "forest offsets",
     "difference-in-differences",

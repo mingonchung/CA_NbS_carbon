@@ -1,0 +1,269 @@
+"domain","ownership","scope","ecoregion_l3","ecoregion","measure","class","value_n","value_km2","denom_n","denom_km2","pct"
+"all_ecoregions","All","statewide","statewide","Statewide","management_of_forest","Forest management",826789,744.110099999274,58571351,52714.2158999485,1.41159284510955
+"all_ecoregions","All","ecoregion","01","Coast Range","management_of_forest","Forest management",233207,209.886299999795,6096810,5487.12899999464,3.82506589511564
+"all_ecoregions","All","ecoregion","04","Cascades","management_of_forest","Forest management",289265,260.338499999746,5160798,4644.71819999547,5.60504402613704
+"all_ecoregions","All","ecoregion","05","Sierra Nevada","management_of_forest","Forest management",161747,145.572299999858,18237046,16413.341399984,0.886914470687852
+"all_ecoregions","All","ecoregion","06","EPA L3 06","management_of_forest","Forest management",1218,1.09619999999893,7312170,6580.95299999358,0.0166571619642322
+"all_ecoregions","All","ecoregion","07","EPA L3 07","management_of_forest","Forest management",0,0,10301,9.27089999999095,0
+"all_ecoregions","All","ecoregion","08","S. California Mountains","management_of_forest","Forest management",2387,2.1482999999979,3843594,3459.23459999662,0.0621033334946407
+"all_ecoregions","All","ecoregion","09","Eastern Cascades","management_of_forest","Forest management",34361,30.9248999999698,2483571,2235.21389999782,1.38353201901617
+"all_ecoregions","All","ecoregion","13","EPA L3 13","management_of_forest","Forest management",125,0.11249999999989,1448734,1303.86059999873,0.00862822298641435
+"all_ecoregions","All","ecoregion","14","EPA L3 14","management_of_forest","Forest management",0,0,211236,190.112399999814,0
+"all_ecoregions","All","ecoregion","78","Klamath Mountains","management_of_forest","Forest management",104471,94.0238999999082,13336330,12002.6969999883,0.783356440639966
+"all_ecoregions","All","ecoregion","80","EPA L3 80","management_of_forest","Forest management",0,0,18331,16.4978999999839,0
+"all_ecoregions","All","ecoregion","81","EPA L3 81","management_of_forest","Forest management",0,0,16579,14.9210999999854,0
+"all_ecoregions","All","ecoregion","85","EPA L3 85","management_of_forest","Forest management",3,0.00269999999999736,390342,351.307799999657,0.000768556804033386
+"all_ecoregions","All","ecoregion","none","No ecoregion","management_of_forest","Forest management",5,0.00449999999999561,5509,4.95809999999516,0.0907605736068252
+"all_ecoregions","P","statewide","statewide","Statewide","management_of_forest","Forest management",316581,284.922899999722,37493731,33744.3578999671,0.844357153999958
+"all_ecoregions","P","ecoregion","01","Coast Range","management_of_forest","Forest management",7138,6.42419999999373,1677619,1509.85709999853,0.425483974609253
+"all_ecoregions","P","ecoregion","04","Cascades","management_of_forest","Forest management",175598,158.038199999846,3554739,3199.26509999688,4.93982821242291
+"all_ecoregions","P","ecoregion","05","Sierra Nevada","management_of_forest","Forest management",92229,83.006099999919,14644429,13179.9860999871,0.629788979822976
+"all_ecoregions","P","ecoregion","06","EPA L3 06","management_of_forest","Forest management",5,0.00449999999999561,1355960,1220.36399999881,0.000368742440779964
+"all_ecoregions","P","ecoregion","07","EPA L3 07","management_of_forest","Forest management",0,0,797,0.7172999999993,0
+"all_ecoregions","P","ecoregion","08","S. California Mountains","management_of_forest","Forest management",2355,2.11949999999793,3430375,3087.33749999699,0.0686513865102212
+"all_ecoregions","P","ecoregion","09","Eastern Cascades","management_of_forest","Forest management",21163,19.0466999999814,1907911,1717.11989999832,1.1092236482729
+"all_ecoregions","P","ecoregion","13","EPA L3 13","management_of_forest","Forest management",71,0.0638999999999376,1402246,1262.02139999877,0.00506330558261532
+"all_ecoregions","P","ecoregion","14","EPA L3 14","management_of_forest","Forest management",0,0,209627,188.664299999816,0
+"all_ecoregions","P","ecoregion","78","Klamath Mountains","management_of_forest","Forest management",18019,16.2170999999842,9068974,8162.07659999203,0.198688407310463
+"all_ecoregions","P","ecoregion","80","EPA L3 80","management_of_forest","Forest management",0,0,12307,11.0762999999892,0
+"all_ecoregions","P","ecoregion","81","EPA L3 81","management_of_forest","Forest management",0,0,16214,14.5925999999858,0
+"all_ecoregions","P","ecoregion","85","EPA L3 85","management_of_forest","Forest management",3,0.00269999999999736,209755,188.779499999816,0.00143024004195371
+"all_ecoregions","P","ecoregion","none","No ecoregion","management_of_forest","Forest management",0,0,2778,2.50019999999756,0
+"all_ecoregions","N","statewide","statewide","Statewide","management_of_forest","Forest management",510208,459.187199999552,21077620,18969.8579999815,2.42061485120237
+"all_ecoregions","N","ecoregion","01","Coast Range","management_of_forest","Forest management",226069,203.462099999801,4419191,3977.27189999612,5.11561957833459
+"all_ecoregions","N","ecoregion","04","Cascades","management_of_forest","Forest management",113667,102.3002999999,1606059,1445.45309999859,7.07738632266934
+"all_ecoregions","N","ecoregion","05","Sierra Nevada","management_of_forest","Forest management",69518,62.5661999999389,3592617,3233.35529999684,1.93502396720831
+"all_ecoregions","N","ecoregion","06","EPA L3 06","management_of_forest","Forest management",1213,1.09169999999893,5956210,5360.58899999477,0.0203652994101954
+"all_ecoregions","N","ecoregion","07","EPA L3 07","management_of_forest","Forest management",0,0,9504,8.55359999999165,0
+"all_ecoregions","N","ecoregion","08","S. California Mountains","management_of_forest","Forest management",32,0.0287999999999719,413219,371.897099999637,0.00774407759565751
+"all_ecoregions","N","ecoregion","09","Eastern Cascades","management_of_forest","Forest management",13198,11.8781999999884,575660,518.093999999494,2.29267275822534
+"all_ecoregions","N","ecoregion","13","EPA L3 13","management_of_forest","Forest management",54,0.0485999999999526,46488,41.8391999999592,0.116159008776458
+"all_ecoregions","N","ecoregion","14","EPA L3 14","management_of_forest","Forest management",0,0,1609,1.44809999999859,0
+"all_ecoregions","N","ecoregion","78","Klamath Mountains","management_of_forest","Forest management",86452,77.8067999999241,4267356,3840.62039999625,2.02589144191392
+"all_ecoregions","N","ecoregion","80","EPA L3 80","management_of_forest","Forest management",0,0,6024,5.42159999999471,0
+"all_ecoregions","N","ecoregion","81","EPA L3 81","management_of_forest","Forest management",0,0,365,0.328499999999679,0
+"all_ecoregions","N","ecoregion","85","EPA L3 85","management_of_forest","Forest management",0,0,180587,162.528299999841,0
+"all_ecoregions","N","ecoregion","none","No ecoregion","management_of_forest","Forest management",5,0.00449999999999561,2731,2.4578999999976,0.18308311973636
+"all_ecoregions","All","statewide","statewide","Statewide","class_of_management","Thinning",268678,241.810199999764,826789,744.110099999274,32.4965620007039
+"all_ecoregions","All","statewide","statewide","Statewide","class_of_management","Clearcut",297724,267.951599999738,826789,744.110099999274,36.009671149471
+"all_ecoregions","All","statewide","statewide","Statewide","class_of_management","Other",260387,234.348299999771,826789,744.110099999274,31.493766849825
+"all_ecoregions","All","ecoregion","01","Coast Range","class_of_management","Thinning",2157,1.9412999999981,233207,209.886299999795,0.924929354607709
+"all_ecoregions","All","ecoregion","01","Coast Range","class_of_management","Clearcut",132867,119.580299999883,233207,209.886299999795,56.9738472687355
+"all_ecoregions","All","ecoregion","01","Coast Range","class_of_management","Other",98183,88.3646999999137,233207,209.886299999795,42.1012233766568
+"all_ecoregions","All","ecoregion","04","Cascades","class_of_management","Thinning",158272,142.444799999861,289265,260.338499999746,54.715226522393
+"all_ecoregions","All","ecoregion","04","Cascades","class_of_management","Clearcut",81733,73.5596999999282,289265,260.338499999746,28.2554059426477
+"all_ecoregions","All","ecoregion","04","Cascades","class_of_management","Other",49260,44.3339999999567,289265,260.338499999746,17.0293675349593
+"all_ecoregions","All","ecoregion","05","Sierra Nevada","class_of_management","Thinning",81713,73.5416999999282,161747,145.572299999858,50.5190204455106
+"all_ecoregions","All","ecoregion","05","Sierra Nevada","class_of_management","Clearcut",21662,19.495799999981,161747,145.572299999858,13.3925204176894
+"all_ecoregions","All","ecoregion","05","Sierra Nevada","class_of_management","Other",58372,52.5347999999487,161747,145.572299999858,36.0884591368001
+"all_ecoregions","All","ecoregion","06","EPA L3 06","class_of_management","Thinning",13,0.0116999999999886,1218,1.09619999999893,1.06732348111658
+"all_ecoregions","All","ecoregion","06","EPA L3 06","class_of_management","Clearcut",215,0.193499999999811,1218,1.09619999999893,17.6518883415435
+"all_ecoregions","All","ecoregion","06","EPA L3 06","class_of_management","Other",990,0.89099999999913,1218,1.09619999999893,81.2807881773399
+"all_ecoregions","All","ecoregion","08","S. California Mountains","class_of_management","Thinning",321,0.288899999999718,2387,2.1482999999979,13.4478424801005
+"all_ecoregions","All","ecoregion","08","S. California Mountains","class_of_management","Other",2066,1.85939999999818,2387,2.1482999999979,86.5521575198995
+"all_ecoregions","All","ecoregion","09","Eastern Cascades","class_of_management","Thinning",15380,13.8419999999865,34361,30.9248999999698,44.7600477285294
+"all_ecoregions","All","ecoregion","09","Eastern Cascades","class_of_management","Clearcut",3616,3.25439999999682,34361,30.9248999999698,10.5235586857193
+"all_ecoregions","All","ecoregion","09","Eastern Cascades","class_of_management","Other",15365,13.8284999999865,34361,30.9248999999698,44.7163935857513
+"all_ecoregions","All","ecoregion","13","EPA L3 13","class_of_management","Thinning",73,0.0656999999999359,125,0.11249999999989,58.4
+"all_ecoregions","All","ecoregion","13","EPA L3 13","class_of_management","Other",52,0.0467999999999543,125,0.11249999999989,41.6
+"all_ecoregions","All","ecoregion","78","Klamath Mountains","class_of_management","Thinning",10747,9.67229999999056,104471,94.0238999999082,10.2870653099903
+"all_ecoregions","All","ecoregion","78","Klamath Mountains","class_of_management","Clearcut",57629,51.8660999999494,104471,94.0238999999082,55.1626767236841
+"all_ecoregions","All","ecoregion","78","Klamath Mountains","class_of_management","Other",36095,32.4854999999683,104471,94.0238999999082,34.5502579663256
+"all_ecoregions","All","ecoregion","85","EPA L3 85","class_of_management","Other",3,0.00269999999999736,3,0.00269999999999736,100
+"all_ecoregions","All","ecoregion","none","No ecoregion","class_of_management","Thinning",2,0.00179999999999824,5,0.00449999999999561,40
+"all_ecoregions","All","ecoregion","none","No ecoregion","class_of_management","Clearcut",2,0.00179999999999824,5,0.00449999999999561,40
+"all_ecoregions","All","ecoregion","none","No ecoregion","class_of_management","Other",1,0.000899999999999121,5,0.00449999999999561,20
+"all_ecoregions","P","statewide","statewide","Statewide","class_of_management","Thinning",241598,217.438199999788,316581,284.922899999722,76.3147504114271
+"all_ecoregions","P","statewide","statewide","Statewide","class_of_management","Clearcut",27977,25.1792999999754,316581,284.922899999722,8.83723280929683
+"all_ecoregions","P","statewide","statewide","Statewide","class_of_management","Other",47006,42.3053999999587,316581,284.922899999722,14.8480167792761
+"all_ecoregions","P","ecoregion","01","Coast Range","class_of_management","Thinning",131,0.117899999999885,7138,6.42419999999373,1.83524796861866
+"all_ecoregions","P","ecoregion","01","Coast Range","class_of_management","Clearcut",1179,1.06109999999896,7138,6.42419999999373,16.5172317175679
+"all_ecoregions","P","ecoregion","01","Coast Range","class_of_management","Other",5828,5.24519999999488,7138,6.42419999999373,81.6475203138134
+"all_ecoregions","P","ecoregion","04","Cascades","class_of_management","Thinning",146822,132.139799999871,175598,158.038199999846,83.612569619244
+"all_ecoregions","P","ecoregion","04","Cascades","class_of_management","Clearcut",13577,12.2192999999881,175598,158.038199999846,7.73186482761763
+"all_ecoregions","P","ecoregion","04","Cascades","class_of_management","Other",15199,13.6790999999866,175598,158.038199999846,8.65556555313842
+"all_ecoregions","P","ecoregion","05","Sierra Nevada","class_of_management","Thinning",73547,66.1922999999354,92229,83.006099999919,79.7438983400015
+"all_ecoregions","P","ecoregion","05","Sierra Nevada","class_of_management","Clearcut",5508,4.95719999999516,92229,83.006099999919,5.97209120775461
+"all_ecoregions","P","ecoregion","05","Sierra Nevada","class_of_management","Other",13174,11.8565999999884,92229,83.006099999919,14.2840104522439
+"all_ecoregions","P","ecoregion","06","EPA L3 06","class_of_management","Thinning",1,0.000899999999999121,5,0.00449999999999561,20
+"all_ecoregions","P","ecoregion","06","EPA L3 06","class_of_management","Clearcut",1,0.000899999999999121,5,0.00449999999999561,20
+"all_ecoregions","P","ecoregion","06","EPA L3 06","class_of_management","Other",3,0.00269999999999736,5,0.00449999999999561,60
+"all_ecoregions","P","ecoregion","08","S. California Mountains","class_of_management","Thinning",320,0.287999999999719,2355,2.11949999999793,13.588110403397
+"all_ecoregions","P","ecoregion","08","S. California Mountains","class_of_management","Other",2035,1.83149999999821,2355,2.11949999999793,86.411889596603
+"all_ecoregions","P","ecoregion","09","Eastern Cascades","class_of_management","Thinning",13493,12.1436999999881,21163,19.0466999999814,63.7575012994377
+"all_ecoregions","P","ecoregion","09","Eastern Cascades","class_of_management","Clearcut",1379,1.24109999999879,21163,19.0466999999814,6.51608940131361
+"all_ecoregions","P","ecoregion","09","Eastern Cascades","class_of_management","Other",6291,5.66189999999447,21163,19.0466999999814,29.7264092992487
+"all_ecoregions","P","ecoregion","13","EPA L3 13","class_of_management","Thinning",71,0.0638999999999376,71,0.0638999999999376,100
+"all_ecoregions","P","ecoregion","78","Klamath Mountains","class_of_management","Thinning",7213,6.49169999999366,18019,16.2170999999842,40.029968366724
+"all_ecoregions","P","ecoregion","78","Klamath Mountains","class_of_management","Clearcut",6333,5.69969999999444,18019,16.2170999999842,35.1462345302181
+"all_ecoregions","P","ecoregion","78","Klamath Mountains","class_of_management","Other",4473,4.02569999999607,18019,16.2170999999842,24.8237971030579
+"all_ecoregions","P","ecoregion","85","EPA L3 85","class_of_management","Other",3,0.00269999999999736,3,0.00269999999999736,100
+"all_ecoregions","N","statewide","statewide","Statewide","class_of_management","Thinning",27080,24.3719999999762,510208,459.187199999552,5.30763923733066
+"all_ecoregions","N","statewide","statewide","Statewide","class_of_management","Clearcut",269747,242.772299999763,510208,459.187199999552,52.8700059583542
+"all_ecoregions","N","statewide","statewide","Statewide","class_of_management","Other",213381,192.042899999813,510208,459.187199999552,41.8223548043151
+"all_ecoregions","N","ecoregion","01","Coast Range","class_of_management","Thinning",2026,1.82339999999822,226069,203.462099999801,0.896186562509676
+"all_ecoregions","N","ecoregion","01","Coast Range","class_of_management","Clearcut",131688,118.519199999884,226069,203.462099999801,58.2512418774799
+"all_ecoregions","N","ecoregion","01","Coast Range","class_of_management","Other",92355,83.1194999999189,226069,203.462099999801,40.8525715600104
+"all_ecoregions","N","ecoregion","04","Cascades","class_of_management","Thinning",11450,10.3049999999899,113667,102.3002999999,10.0732842425682
+"all_ecoregions","N","ecoregion","04","Cascades","class_of_management","Clearcut",68156,61.3403999999401,113667,102.3002999999,59.9611144835352
+"all_ecoregions","N","ecoregion","04","Cascades","class_of_management","Other",34061,30.6548999999701,113667,102.3002999999,29.9656012738966
+"all_ecoregions","N","ecoregion","05","Sierra Nevada","class_of_management","Thinning",8166,7.34939999999283,69518,62.5661999999389,11.7465980033948
+"all_ecoregions","N","ecoregion","05","Sierra Nevada","class_of_management","Clearcut",16154,14.5385999999858,69518,62.5661999999389,23.2371472136713
+"all_ecoregions","N","ecoregion","05","Sierra Nevada","class_of_management","Other",45198,40.6781999999603,69518,62.5661999999389,65.0162547829339
+"all_ecoregions","N","ecoregion","06","EPA L3 06","class_of_management","Thinning",12,0.0107999999999895,1213,1.09169999999893,0.989282769991756
+"all_ecoregions","N","ecoregion","06","EPA L3 06","class_of_management","Clearcut",214,0.192599999999812,1213,1.09169999999893,17.6422093981863
+"all_ecoregions","N","ecoregion","06","EPA L3 06","class_of_management","Other",987,0.888299999999133,1213,1.09169999999893,81.3685078318219
+"all_ecoregions","N","ecoregion","08","S. California Mountains","class_of_management","Thinning",1,0.000899999999999121,32,0.0287999999999719,3.125
+"all_ecoregions","N","ecoregion","08","S. California Mountains","class_of_management","Other",31,0.0278999999999728,32,0.0287999999999719,96.875
+"all_ecoregions","N","ecoregion","09","Eastern Cascades","class_of_management","Thinning",1887,1.69829999999834,13198,11.8781999999884,14.2976208516442
+"all_ecoregions","N","ecoregion","09","Eastern Cascades","class_of_management","Clearcut",2237,2.01329999999803,13198,11.8781999999884,16.9495378087589
+"all_ecoregions","N","ecoregion","09","Eastern Cascades","class_of_management","Other",9074,8.16659999999203,13198,11.8781999999884,68.7528413395969
+"all_ecoregions","N","ecoregion","13","EPA L3 13","class_of_management","Thinning",2,0.00179999999999824,54,0.0485999999999526,3.7037037037037
+"all_ecoregions","N","ecoregion","13","EPA L3 13","class_of_management","Other",52,0.0467999999999543,54,0.0485999999999526,96.2962962962963
+"all_ecoregions","N","ecoregion","78","Klamath Mountains","class_of_management","Thinning",3534,3.1805999999969,86452,77.8067999999241,4.087817517235
+"all_ecoregions","N","ecoregion","78","Klamath Mountains","class_of_management","Clearcut",51296,46.1663999999549,86452,77.8067999999241,59.3346596955536
+"all_ecoregions","N","ecoregion","78","Klamath Mountains","class_of_management","Other",31622,28.4597999999722,86452,77.8067999999241,36.5775227872114
+"all_ecoregions","N","ecoregion","none","No ecoregion","class_of_management","Thinning",2,0.00179999999999824,5,0.00449999999999561,40
+"all_ecoregions","N","ecoregion","none","No ecoregion","class_of_management","Clearcut",2,0.00179999999999824,5,0.00449999999999561,40
+"all_ecoregions","N","ecoregion","none","No ecoregion","class_of_management","Other",1,0.000899999999999121,5,0.00449999999999561,20
+"all_ecoregions","All","ecoregion","01","Coast Range","ecoregion_of_statewide_management","Forest management",233207,209.886299999795,826789,744.110099999274,28.2063501086734
+"all_ecoregions","All","ecoregion","04","Cascades","ecoregion_of_statewide_management","Forest management",289265,260.338499999746,826789,744.110099999274,34.9865564249162
+"all_ecoregions","All","ecoregion","05","Sierra Nevada","ecoregion_of_statewide_management","Forest management",161747,145.572299999858,826789,744.110099999274,19.5632743057781
+"all_ecoregions","All","ecoregion","06","EPA L3 06","ecoregion_of_statewide_management","Forest management",1218,1.09619999999893,826789,744.110099999274,0.147316909150944
+"all_ecoregions","All","ecoregion","07","EPA L3 07","ecoregion_of_statewide_management","Forest management",0,0,826789,744.110099999274,0
+"all_ecoregions","All","ecoregion","08","S. California Mountains","ecoregion_of_statewide_management","Forest management",2387,2.1482999999979,826789,744.110099999274,0.288707275979724
+"all_ecoregions","All","ecoregion","09","Eastern Cascades","ecoregion_of_statewide_management","Forest management",34361,30.9248999999698,826789,744.110099999274,4.15595756595697
+"all_ecoregions","All","ecoregion","13","EPA L3 13","ecoregion_of_statewide_management","Forest management",125,0.11249999999989,826789,744.110099999274,0.0151187304136847
+"all_ecoregions","All","ecoregion","14","EPA L3 14","ecoregion_of_statewide_management","Forest management",0,0,826789,744.110099999274,0
+"all_ecoregions","All","ecoregion","78","Klamath Mountains","ecoregion_of_statewide_management","Forest management",104471,94.0238999999082,826789,744.110099999274,12.6357510803845
+"all_ecoregions","All","ecoregion","80","EPA L3 80","ecoregion_of_statewide_management","Forest management",0,0,826789,744.110099999274,0
+"all_ecoregions","All","ecoregion","81","EPA L3 81","ecoregion_of_statewide_management","Forest management",0,0,826789,744.110099999274,0
+"all_ecoregions","All","ecoregion","85","EPA L3 85","ecoregion_of_statewide_management","Forest management",3,0.00269999999999736,826789,744.110099999274,0.000362849529928434
+"all_ecoregions","All","ecoregion","none","No ecoregion","ecoregion_of_statewide_management","Forest management",5,0.00449999999999561,826789,744.110099999274,0.00060474921654739
+"all_ecoregions","P","ecoregion","01","Coast Range","ecoregion_of_statewide_management","Forest management",7138,6.42419999999373,316581,284.922899999722,2.25471522296032
+"all_ecoregions","P","ecoregion","04","Cascades","ecoregion_of_statewide_management","Forest management",175598,158.038199999846,316581,284.922899999722,55.4670052845875
+"all_ecoregions","P","ecoregion","05","Sierra Nevada","ecoregion_of_statewide_management","Forest management",92229,83.006099999919,316581,284.922899999722,29.1328285652013
+"all_ecoregions","P","ecoregion","06","EPA L3 06","ecoregion_of_statewide_management","Forest management",5,0.00449999999999561,316581,284.922899999722,0.00157937463082118
+"all_ecoregions","P","ecoregion","07","EPA L3 07","ecoregion_of_statewide_management","Forest management",0,0,316581,284.922899999722,0
+"all_ecoregions","P","ecoregion","08","S. California Mountains","ecoregion_of_statewide_management","Forest management",2355,2.11949999999793,316581,284.922899999722,0.743885451116776
+"all_ecoregions","P","ecoregion","09","Eastern Cascades","ecoregion_of_statewide_management","Forest management",21163,19.0466999999814,316581,284.922899999722,6.68486106241373
+"all_ecoregions","P","ecoregion","13","EPA L3 13","ecoregion_of_statewide_management","Forest management",71,0.0638999999999376,316581,284.922899999722,0.0224271197576608
+"all_ecoregions","P","ecoregion","14","EPA L3 14","ecoregion_of_statewide_management","Forest management",0,0,316581,284.922899999722,0
+"all_ecoregions","P","ecoregion","78","Klamath Mountains","ecoregion_of_statewide_management","Forest management",18019,16.2170999999842,316581,284.922899999722,5.69175029455337
+"all_ecoregions","P","ecoregion","80","EPA L3 80","ecoregion_of_statewide_management","Forest management",0,0,316581,284.922899999722,0
+"all_ecoregions","P","ecoregion","81","EPA L3 81","ecoregion_of_statewide_management","Forest management",0,0,316581,284.922899999722,0
+"all_ecoregions","P","ecoregion","85","EPA L3 85","ecoregion_of_statewide_management","Forest management",3,0.00269999999999736,316581,284.922899999722,0.000947624778492708
+"all_ecoregions","P","ecoregion","none","No ecoregion","ecoregion_of_statewide_management","Forest management",0,0,316581,284.922899999722,0
+"all_ecoregions","N","ecoregion","01","Coast Range","ecoregion_of_statewide_management","Forest management",226069,203.462099999801,510208,459.187199999552,44.3091837054691
+"all_ecoregions","N","ecoregion","04","Cascades","ecoregion_of_statewide_management","Forest management",113667,102.3002999999,510208,459.187199999552,22.2785609006523
+"all_ecoregions","N","ecoregion","05","Sierra Nevada","ecoregion_of_statewide_management","Forest management",69518,62.5661999999389,510208,459.187199999552,13.6254233567486
+"all_ecoregions","N","ecoregion","06","EPA L3 06","ecoregion_of_statewide_management","Forest management",1213,1.09169999999893,510208,459.187199999552,0.237746174109383
+"all_ecoregions","N","ecoregion","07","EPA L3 07","ecoregion_of_statewide_management","Forest management",0,0,510208,459.187199999552,0
+"all_ecoregions","N","ecoregion","08","S. California Mountains","ecoregion_of_statewide_management","Forest management",32,0.0287999999999719,510208,459.187199999552,0.00627195183140993
+"all_ecoregions","N","ecoregion","09","Eastern Cascades","ecoregion_of_statewide_management","Forest management",13198,11.8781999999884,510208,459.187199999552,2.58678813346713
+"all_ecoregions","N","ecoregion","13","EPA L3 13","ecoregion_of_statewide_management","Forest management",54,0.0485999999999526,510208,459.187199999552,0.0105839187155043
+"all_ecoregions","N","ecoregion","14","EPA L3 14","ecoregion_of_statewide_management","Forest management",0,0,510208,459.187199999552,0
+"all_ecoregions","N","ecoregion","78","Klamath Mountains","ecoregion_of_statewide_management","Forest management",86452,77.8067999999241,510208,459.187199999552,16.9444618665329
+"all_ecoregions","N","ecoregion","80","EPA L3 80","ecoregion_of_statewide_management","Forest management",0,0,510208,459.187199999552,0
+"all_ecoregions","N","ecoregion","81","EPA L3 81","ecoregion_of_statewide_management","Forest management",0,0,510208,459.187199999552,0
+"all_ecoregions","N","ecoregion","85","EPA L3 85","ecoregion_of_statewide_management","Forest management",0,0,510208,459.187199999552,0
+"all_ecoregions","N","ecoregion","none","No ecoregion","ecoregion_of_statewide_management","Forest management",5,0.00449999999999561,510208,459.187199999552,0.000979992473657802
+"figure_ecoregions","All","statewide","statewide","Statewide","management_of_forest","Forest management",825438,742.894199999275,49158149,44242.3340999568,1.67914784586377
+"figure_ecoregions","All","ecoregion","01","Coast Range","management_of_forest","Forest management",233207,209.886299999795,6096810,5487.12899999464,3.82506589511564
+"figure_ecoregions","All","ecoregion","04","Cascades","management_of_forest","Forest management",289265,260.338499999746,5160798,4644.71819999547,5.60504402613704
+"figure_ecoregions","All","ecoregion","05","Sierra Nevada","management_of_forest","Forest management",161747,145.572299999858,18237046,16413.341399984,0.886914470687852
+"figure_ecoregions","All","ecoregion","08","S. California Mountains","management_of_forest","Forest management",2387,2.1482999999979,3843594,3459.23459999662,0.0621033334946407
+"figure_ecoregions","All","ecoregion","09","Eastern Cascades","management_of_forest","Forest management",34361,30.9248999999698,2483571,2235.21389999782,1.38353201901617
+"figure_ecoregions","All","ecoregion","78","Klamath Mountains","management_of_forest","Forest management",104471,94.0238999999082,13336330,12002.6969999883,0.783356440639966
+"figure_ecoregions","P","statewide","statewide","Statewide","management_of_forest","Forest management",316502,284.851799999722,34284047,30855.6422999699,0.923175726599605
+"figure_ecoregions","P","ecoregion","01","Coast Range","management_of_forest","Forest management",7138,6.42419999999373,1677619,1509.85709999853,0.425483974609253
+"figure_ecoregions","P","ecoregion","04","Cascades","management_of_forest","Forest management",175598,158.038199999846,3554739,3199.26509999688,4.93982821242291
+"figure_ecoregions","P","ecoregion","05","Sierra Nevada","management_of_forest","Forest management",92229,83.006099999919,14644429,13179.9860999871,0.629788979822976
+"figure_ecoregions","P","ecoregion","08","S. California Mountains","management_of_forest","Forest management",2355,2.11949999999793,3430375,3087.33749999699,0.0686513865102212
+"figure_ecoregions","P","ecoregion","09","Eastern Cascades","management_of_forest","Forest management",21163,19.0466999999814,1907911,1717.11989999832,1.1092236482729
+"figure_ecoregions","P","ecoregion","78","Klamath Mountains","management_of_forest","Forest management",18019,16.2170999999842,9068974,8162.07659999203,0.198688407310463
+"figure_ecoregions","N","statewide","statewide","Statewide","management_of_forest","Forest management",508936,458.042399999553,14874102,13386.6917999869,3.42162505003663
+"figure_ecoregions","N","ecoregion","01","Coast Range","management_of_forest","Forest management",226069,203.462099999801,4419191,3977.27189999612,5.11561957833459
+"figure_ecoregions","N","ecoregion","04","Cascades","management_of_forest","Forest management",113667,102.3002999999,1606059,1445.45309999859,7.07738632266934
+"figure_ecoregions","N","ecoregion","05","Sierra Nevada","management_of_forest","Forest management",69518,62.5661999999389,3592617,3233.35529999684,1.93502396720831
+"figure_ecoregions","N","ecoregion","08","S. California Mountains","management_of_forest","Forest management",32,0.0287999999999719,413219,371.897099999637,0.00774407759565751
+"figure_ecoregions","N","ecoregion","09","Eastern Cascades","management_of_forest","Forest management",13198,11.8781999999884,575660,518.093999999494,2.29267275822534
+"figure_ecoregions","N","ecoregion","78","Klamath Mountains","management_of_forest","Forest management",86452,77.8067999999241,4267356,3840.62039999625,2.02589144191392
+"figure_ecoregions","All","statewide","statewide","Statewide","class_of_management","Thinning",268590,241.730999999764,825438,742.894199999275,32.5390883385548
+"figure_ecoregions","All","statewide","statewide","Statewide","class_of_management","Clearcut",297507,267.756299999739,825438,742.894199999275,36.0423193504539
+"figure_ecoregions","All","statewide","statewide","Statewide","class_of_management","Other",259341,233.406899999772,825438,742.894199999275,31.4185923109913
+"figure_ecoregions","All","ecoregion","01","Coast Range","class_of_management","Thinning",2157,1.9412999999981,233207,209.886299999795,0.924929354607709
+"figure_ecoregions","All","ecoregion","01","Coast Range","class_of_management","Clearcut",132867,119.580299999883,233207,209.886299999795,56.9738472687355
+"figure_ecoregions","All","ecoregion","01","Coast Range","class_of_management","Other",98183,88.3646999999137,233207,209.886299999795,42.1012233766568
+"figure_ecoregions","All","ecoregion","04","Cascades","class_of_management","Thinning",158272,142.444799999861,289265,260.338499999746,54.715226522393
+"figure_ecoregions","All","ecoregion","04","Cascades","class_of_management","Clearcut",81733,73.5596999999282,289265,260.338499999746,28.2554059426477
+"figure_ecoregions","All","ecoregion","04","Cascades","class_of_management","Other",49260,44.3339999999567,289265,260.338499999746,17.0293675349593
+"figure_ecoregions","All","ecoregion","05","Sierra Nevada","class_of_management","Thinning",81713,73.5416999999282,161747,145.572299999858,50.5190204455106
+"figure_ecoregions","All","ecoregion","05","Sierra Nevada","class_of_management","Clearcut",21662,19.495799999981,161747,145.572299999858,13.3925204176894
+"figure_ecoregions","All","ecoregion","05","Sierra Nevada","class_of_management","Other",58372,52.5347999999487,161747,145.572299999858,36.0884591368001
+"figure_ecoregions","All","ecoregion","08","S. California Mountains","class_of_management","Thinning",321,0.288899999999718,2387,2.1482999999979,13.4478424801005
+"figure_ecoregions","All","ecoregion","08","S. California Mountains","class_of_management","Other",2066,1.85939999999818,2387,2.1482999999979,86.5521575198995
+"figure_ecoregions","All","ecoregion","09","Eastern Cascades","class_of_management","Thinning",15380,13.8419999999865,34361,30.9248999999698,44.7600477285294
+"figure_ecoregions","All","ecoregion","09","Eastern Cascades","class_of_management","Clearcut",3616,3.25439999999682,34361,30.9248999999698,10.5235586857193
+"figure_ecoregions","All","ecoregion","09","Eastern Cascades","class_of_management","Other",15365,13.8284999999865,34361,30.9248999999698,44.7163935857513
+"figure_ecoregions","All","ecoregion","78","Klamath Mountains","class_of_management","Thinning",10747,9.67229999999056,104471,94.0238999999082,10.2870653099903
+"figure_ecoregions","All","ecoregion","78","Klamath Mountains","class_of_management","Clearcut",57629,51.8660999999494,104471,94.0238999999082,55.1626767236841
+"figure_ecoregions","All","ecoregion","78","Klamath Mountains","class_of_management","Other",36095,32.4854999999683,104471,94.0238999999082,34.5502579663256
+"figure_ecoregions","P","statewide","statewide","Statewide","class_of_management","Thinning",241526,217.373399999788,316502,284.851799999722,76.3110501671395
+"figure_ecoregions","P","statewide","statewide","Statewide","class_of_management","Clearcut",27976,25.1783999999754,316502,284.851799999722,8.83912265957245
+"figure_ecoregions","P","statewide","statewide","Statewide","class_of_management","Other",47000,42.2999999999587,316502,284.851799999722,14.849827173288
+"figure_ecoregions","P","ecoregion","01","Coast Range","class_of_management","Thinning",131,0.117899999999885,7138,6.42419999999373,1.83524796861866
+"figure_ecoregions","P","ecoregion","01","Coast Range","class_of_management","Clearcut",1179,1.06109999999896,7138,6.42419999999373,16.5172317175679
+"figure_ecoregions","P","ecoregion","01","Coast Range","class_of_management","Other",5828,5.24519999999488,7138,6.42419999999373,81.6475203138134
+"figure_ecoregions","P","ecoregion","04","Cascades","class_of_management","Thinning",146822,132.139799999871,175598,158.038199999846,83.612569619244
+"figure_ecoregions","P","ecoregion","04","Cascades","class_of_management","Clearcut",13577,12.2192999999881,175598,158.038199999846,7.73186482761763
+"figure_ecoregions","P","ecoregion","04","Cascades","class_of_management","Other",15199,13.6790999999866,175598,158.038199999846,8.65556555313842
+"figure_ecoregions","P","ecoregion","05","Sierra Nevada","class_of_management","Thinning",73547,66.1922999999354,92229,83.006099999919,79.7438983400015
+"figure_ecoregions","P","ecoregion","05","Sierra Nevada","class_of_management","Clearcut",5508,4.95719999999516,92229,83.006099999919,5.97209120775461
+"figure_ecoregions","P","ecoregion","05","Sierra Nevada","class_of_management","Other",13174,11.8565999999884,92229,83.006099999919,14.2840104522439
+"figure_ecoregions","P","ecoregion","08","S. California Mountains","class_of_management","Thinning",320,0.287999999999719,2355,2.11949999999793,13.588110403397
+"figure_ecoregions","P","ecoregion","08","S. California Mountains","class_of_management","Other",2035,1.83149999999821,2355,2.11949999999793,86.411889596603
+"figure_ecoregions","P","ecoregion","09","Eastern Cascades","class_of_management","Thinning",13493,12.1436999999881,21163,19.0466999999814,63.7575012994377
+"figure_ecoregions","P","ecoregion","09","Eastern Cascades","class_of_management","Clearcut",1379,1.24109999999879,21163,19.0466999999814,6.51608940131361
+"figure_ecoregions","P","ecoregion","09","Eastern Cascades","class_of_management","Other",6291,5.66189999999447,21163,19.0466999999814,29.7264092992487
+"figure_ecoregions","P","ecoregion","78","Klamath Mountains","class_of_management","Thinning",7213,6.49169999999366,18019,16.2170999999842,40.029968366724
+"figure_ecoregions","P","ecoregion","78","Klamath Mountains","class_of_management","Clearcut",6333,5.69969999999444,18019,16.2170999999842,35.1462345302181
+"figure_ecoregions","P","ecoregion","78","Klamath Mountains","class_of_management","Other",4473,4.02569999999607,18019,16.2170999999842,24.8237971030579
+"figure_ecoregions","N","statewide","statewide","Statewide","class_of_management","Thinning",27064,24.3575999999762,508936,458.042399999553,5.31776097583979
+"figure_ecoregions","N","statewide","statewide","Statewide","class_of_management","Clearcut",269531,242.577899999763,508936,458.042399999553,52.9597041671251
+"figure_ecoregions","N","statewide","statewide","Statewide","class_of_management","Other",212341,191.106899999813,508936,458.042399999553,41.7225348570351
+"figure_ecoregions","N","ecoregion","01","Coast Range","class_of_management","Thinning",2026,1.82339999999822,226069,203.462099999801,0.896186562509676
+"figure_ecoregions","N","ecoregion","01","Coast Range","class_of_management","Clearcut",131688,118.519199999884,226069,203.462099999801,58.2512418774799
+"figure_ecoregions","N","ecoregion","01","Coast Range","class_of_management","Other",92355,83.1194999999189,226069,203.462099999801,40.8525715600104
+"figure_ecoregions","N","ecoregion","04","Cascades","class_of_management","Thinning",11450,10.3049999999899,113667,102.3002999999,10.0732842425682
+"figure_ecoregions","N","ecoregion","04","Cascades","class_of_management","Clearcut",68156,61.3403999999401,113667,102.3002999999,59.9611144835352
+"figure_ecoregions","N","ecoregion","04","Cascades","class_of_management","Other",34061,30.6548999999701,113667,102.3002999999,29.9656012738966
+"figure_ecoregions","N","ecoregion","05","Sierra Nevada","class_of_management","Thinning",8166,7.34939999999283,69518,62.5661999999389,11.7465980033948
+"figure_ecoregions","N","ecoregion","05","Sierra Nevada","class_of_management","Clearcut",16154,14.5385999999858,69518,62.5661999999389,23.2371472136713
+"figure_ecoregions","N","ecoregion","05","Sierra Nevada","class_of_management","Other",45198,40.6781999999603,69518,62.5661999999389,65.0162547829339
+"figure_ecoregions","N","ecoregion","08","S. California Mountains","class_of_management","Thinning",1,0.000899999999999121,32,0.0287999999999719,3.125
+"figure_ecoregions","N","ecoregion","08","S. California Mountains","class_of_management","Other",31,0.0278999999999728,32,0.0287999999999719,96.875
+"figure_ecoregions","N","ecoregion","09","Eastern Cascades","class_of_management","Thinning",1887,1.69829999999834,13198,11.8781999999884,14.2976208516442
+"figure_ecoregions","N","ecoregion","09","Eastern Cascades","class_of_management","Clearcut",2237,2.01329999999803,13198,11.8781999999884,16.9495378087589
+"figure_ecoregions","N","ecoregion","09","Eastern Cascades","class_of_management","Other",9074,8.16659999999203,13198,11.8781999999884,68.7528413395969
+"figure_ecoregions","N","ecoregion","78","Klamath Mountains","class_of_management","Thinning",3534,3.1805999999969,86452,77.8067999999241,4.087817517235
+"figure_ecoregions","N","ecoregion","78","Klamath Mountains","class_of_management","Clearcut",51296,46.1663999999549,86452,77.8067999999241,59.3346596955536
+"figure_ecoregions","N","ecoregion","78","Klamath Mountains","class_of_management","Other",31622,28.4597999999722,86452,77.8067999999241,36.5775227872114
+"figure_ecoregions","All","ecoregion","01","Coast Range","ecoregion_of_statewide_management","Forest management",233207,209.886299999795,825438,742.894199999275,28.2525156341239
+"figure_ecoregions","All","ecoregion","04","Cascades","ecoregion_of_statewide_management","Forest management",289265,260.338499999746,825438,742.894199999275,35.0438191602519
+"figure_ecoregions","All","ecoregion","05","Sierra Nevada","ecoregion_of_statewide_management","Forest management",161747,145.572299999858,825438,742.894199999275,19.5952936501591
+"figure_ecoregions","All","ecoregion","08","S. California Mountains","ecoregion_of_statewide_management","Forest management",2387,2.1482999999979,825438,742.894199999275,0.289179805145874
+"figure_ecoregions","All","ecoregion","09","Eastern Cascades","ecoregion_of_statewide_management","Forest management",34361,30.9248999999698,825438,742.894199999275,4.16275965002823
+"figure_ecoregions","All","ecoregion","78","Klamath Mountains","ecoregion_of_statewide_management","Forest management",104471,94.0238999999082,825438,742.894199999275,12.656432100291
+"figure_ecoregions","P","ecoregion","01","Coast Range","ecoregion_of_statewide_management","Forest management",7138,6.42419999999373,316502,284.851799999722,2.25527800772191
+"figure_ecoregions","P","ecoregion","04","Cascades","ecoregion_of_statewide_management","Forest management",175598,158.038199999846,316502,284.851799999722,55.4808500420218
+"figure_ecoregions","P","ecoregion","05","Sierra Nevada","ecoregion_of_statewide_management","Forest management",92229,83.006099999919,316502,284.851799999722,29.1401002205357
+"figure_ecoregions","P","ecoregion","08","S. California Mountains","ecoregion_of_statewide_management","Forest management",2355,2.11949999999793,316502,284.851799999722,0.744071127512622
+"figure_ecoregions","P","ecoregion","09","Eastern Cascades","ecoregion_of_statewide_management","Forest management",21163,19.0466999999814,316502,284.851799999722,6.68652962698498
+"figure_ecoregions","P","ecoregion","78","Klamath Mountains","ecoregion_of_statewide_management","Forest management",18019,16.2170999999842,316502,284.851799999722,5.69317097522291
+"figure_ecoregions","N","ecoregion","01","Coast Range","ecoregion_of_statewide_management","Forest management",226069,203.462099999801,508936,458.042399999553,44.4199270635208
+"figure_ecoregions","N","ecoregion","04","Cascades","ecoregion_of_statewide_management","Forest management",113667,102.3002999999,508936,458.042399999553,22.3342424194791
+"figure_ecoregions","N","ecoregion","05","Sierra Nevada","ecoregion_of_statewide_management","Forest management",69518,62.5661999999389,508936,458.042399999553,13.6594778125344
+"figure_ecoregions","N","ecoregion","08","S. California Mountains","ecoregion_of_statewide_management","Forest management",32,0.0287999999999719,508936,458.042399999553,0.00628762752094566
+"figure_ecoregions","N","ecoregion","09","Eastern Cascades","ecoregion_of_statewide_management","Forest management",13198,11.8781999999884,508936,458.042399999553,2.59325337567003
+"figure_ecoregions","N","ecoregion","78","Klamath Mountains","ecoregion_of_statewide_management","Forest management",86452,77.8067999999241,508936,458.042399999553,16.9868117012748

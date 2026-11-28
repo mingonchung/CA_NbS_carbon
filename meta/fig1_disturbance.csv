@@ -1,0 +1,83 @@
+"ecoregion_l3","ownership","category","n","area_km2","ecoregion"
+"","N","Undisturbed",2249,2.02409999999802,"Statewide"
+"","N","Wildfire",463,0.416699999999593,"Statewide"
+"","N","Thinning",5,0.00449999999999561,"Statewide"
+"","N","Offset",14,0.0125999999999877,"Statewide"
+"","P","Undisturbed",2555,2.29949999999776,"Statewide"
+"","P","Wildfire",223,0.200699999999804,"Statewide"
+"01","N","Undisturbed",3771165,3394.04849999669,"Coast Range"
+"01","N","Wildfire",150532,135.478799999868,"Coast Range"
+"01","N","Thinning",226069,203.462099999801,"Coast Range"
+"01","N","Offset",271425,244.282499999762,"Coast Range"
+"01","P","Undisturbed",1527401,1374.66089999866,"Coast Range"
+"01","P","Wildfire",142488,128.239199999875,"Coast Range"
+"01","P","Thinning",7138,6.42419999999373,"Coast Range"
+"01","P","Offset",592,0.53279999999948,"Coast Range"
+"04","N","Undisturbed",1164564,1048.10759999898,"Cascades"
+"04","N","Wildfire",306311,275.679899999731,"Cascades"
+"04","N","Thinning",113667,102.3002999999,"Cascades"
+"04","N","Offset",21517,19.3652999999811,"Cascades"
+"04","P","Undisturbed",2588193,2329.37369999773,"Cascades"
+"04","P","Wildfire",790904,711.813599999305,"Cascades"
+"04","P","Thinning",175598,158.038199999846,"Cascades"
+"04","P","Offset",44,0.0395999999999613,"Cascades"
+"05","N","Undisturbed",2830354,2547.31859999751,"Sierra Nevada"
+"05","N","Wildfire",692745,623.470499999391,"Sierra Nevada"
+"05","N","Thinning",69518,62.5661999999389,"Sierra Nevada"
+"05","P","Undisturbed",10326652,9293.98679999093,"Sierra Nevada"
+"05","P","Wildfire",4225548,3802.99319999629,"Sierra Nevada"
+"05","P","Thinning",92229,83.006099999919,"Sierra Nevada"
+"06","N","Undisturbed",5011749,4510.5740999956,NA
+"06","N","Wildfire",937155,843.439499999177,NA
+"06","N","Thinning",1213,1.09169999999893,NA
+"06","N","Offset",6093,5.48369999999465,NA
+"06","P","Undisturbed",852397,767.157299999251,NA
+"06","P","Wildfire",503548,453.193199999558,NA
+"06","P","Thinning",5,0.00449999999999561,NA
+"06","P","Offset",10,0.00899999999999121,NA
+"07","N","Undisturbed",9504,8.55359999999165,NA
+"07","P","Undisturbed",797,0.7172999999993,NA
+"08","N","Undisturbed",232848,209.563199999795,"Southern California Mountains"
+"08","N","Wildfire",180339,162.305099999842,"Southern California Mountains"
+"08","N","Thinning",32,0.0287999999999719,"Southern California Mountains"
+"08","P","Undisturbed",1487077,1338.36929999869,"Southern California Mountains"
+"08","P","Wildfire",1940943,1746.84869999829,"Southern California Mountains"
+"08","P","Thinning",2355,2.11949999999793,"Southern California Mountains"
+"09","N","Undisturbed",477622,429.85979999958,"Eastern Cascades"
+"09","N","Wildfire",84836,76.3523999999255,"Eastern Cascades"
+"09","N","Thinning",13198,11.8781999999884,"Eastern Cascades"
+"09","N","Offset",4,0.00359999999999649,"Eastern Cascades"
+"09","P","Undisturbed",1675673,1508.10569999853,"Eastern Cascades"
+"09","P","Wildfire",211075,189.967499999815,"Eastern Cascades"
+"09","P","Thinning",21163,19.0466999999814,"Eastern Cascades"
+"13","N","Undisturbed",43216,38.894399999962,NA
+"13","N","Wildfire",3218,2.89619999999717,NA
+"13","N","Thinning",54,0.0485999999999526,NA
+"13","P","Undisturbed",1315715,1184.14349999884,NA
+"13","P","Wildfire",86460,77.813999999924,NA
+"13","P","Thinning",71,0.0638999999999376,NA
+"14","N","Undisturbed",955,0.859499999999161,NA
+"14","N","Wildfire",654,0.588599999999425,NA
+"14","P","Undisturbed",203653,183.287699999821,NA
+"14","P","Wildfire",5974,5.37659999999475,NA
+"78","N","Undisturbed",3316885,2985.19649999709,"Klamath Mountains"
+"78","N","Wildfire",568531,511.677899999501,"Klamath Mountains"
+"78","N","Thinning",86452,77.8067999999241,"Klamath Mountains"
+"78","N","Offset",295488,265.93919999974,"Klamath Mountains"
+"78","P","Undisturbed",4965219,4468.69709999564,"Klamath Mountains"
+"78","P","Wildfire",4084324,3675.89159999641,"Klamath Mountains"
+"78","P","Thinning",18019,16.2170999999842,"Klamath Mountains"
+"78","P","Offset",1412,1.27079999999876,"Klamath Mountains"
+"80","N","Undisturbed",5704,5.13359999999499,NA
+"80","N","Wildfire",320,0.287999999999719,NA
+"80","P","Undisturbed",7893,7.10369999999307,NA
+"80","P","Wildfire",4414,3.97259999999612,NA
+"81","N","Undisturbed",81,0.0728999999999288,NA
+"81","N","Wildfire",284,0.25559999999975,NA
+"81","P","Undisturbed",15564,14.0075999999863,NA
+"81","P","Wildfire",650,0.584999999999429,NA
+"85","N","Undisturbed",82964,74.6675999999271,NA
+"85","N","Wildfire",97623,87.8606999999142,NA
+"85","P","Undisturbed",103093,92.7836999999094,NA
+"85","P","Wildfire",106659,95.9930999999063,NA
+"85","P","Thinning",3,0.00269999999999736,NA

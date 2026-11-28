@@ -8,6 +8,10 @@
 ### Shapefiles are copied as a file set. Copying only the .shp yields a layer
 ### that opens with no attributes or no CRS, which fails late and confusingly.
 ###
+### Layers with a file_extra entry (thin_thp) are two file sets read together,
+### and both are staged. Revised 2026-11-07 after the second set was left on
+### /projects and every thin_thp task failed.
+###
 ### Run once, on a compile node or as a short job. Safe to rerun, since existing
 ### files are skipped unless overwrite = TRUE.
 ###
@@ -38,6 +42,17 @@ for (i in seq_len(nrow(ca_vector_layers))) {
   }
 
   copied <- ca_stage_shapefile(sub, fil, overwrite = OVERWRITE)
+
+  # Second file set of a stacked layer. thin_thp reads THPs_Historical_prj.shp
+  # and THPs_prj.shp together (ca_read_vector_layer, require_scratch = TRUE).
+  ext_fil <- ca_vector_layers$file_extra[i]
+  if (!is.na(ext_fil)) {
+    if (!file.exists(ca_master(sub, ext_fil))) {
+      stop(lay, " extra file set missing on /projects: ",
+           ca_master(sub, ext_fil))
+    }
+    copied <- c(copied, ca_stage_shapefile(sub, ext_fil, overwrite = OVERWRITE))
+  }
 
   exts <- toupper(tools::file_ext(basename(copied)))
   ca_log(lay, "  ", length(copied), " files  ",
@@ -95,12 +110,17 @@ if (dir.exists(src)) {
 # ---------------------------------------------------------------------------
 # VERIFY
 # ---------------------------------------------------------------------------
+# Every file set an array task will open, including file_extra, must resolve
+# to scratch.
 
 ca_log("--- verification, resolved from scratch first ---")
 for (i in seq_len(nrow(ca_vector_layers))) {
-  p <- ca_find_input(ca_vector_layers$subdir[i], ca_vector_layers$file[i])
-  ca_log(sprintf("%-16s %s", ca_vector_layers$layer[i],
-                 if (is.na(p)) "MISSING" else attr(p, "location")))
+  fs <- c(ca_vector_layers$file[i], ca_vector_layers$file_extra[i])
+  for (f in fs[!is.na(fs)]) {
+    p <- ca_find_input(ca_vector_layers$subdir[i], f)
+    ca_log(sprintf("%-16s %-48s %s", ca_vector_layers$layer[i], f,
+                   if (is.na(p)) "MISSING" else attr(p, "location")))
+  }
 }
 
 ca_log("Stage 3c staging complete.")

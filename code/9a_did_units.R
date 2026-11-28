@@ -33,10 +33,22 @@
 ###    UP_UNP, through ca_did_gvar(). Unknown CPAD years take the floor and
 ###    carry pa_year_known so the sensitivity is a filter, not a second panel.
 ###
+### RESTRATIFY, minor revision 2026-11-07
+###
+### Replaces the Knight intensity stratum of the thinning pairings with the
+### silvicultural class (ca_thin_class, ca_thin_event_class in ca_config.R).
+### Reads the existing units files and the stage 5a thinning events, never the
+### stage 6 groups or the matched files, so units, pairs, cohorts, and gvar are
+### untouched and only the stratum changes. The intensity stratum is kept as
+### stratum_knight and the class as thin_class, so the mode is rerunnable and
+### the intensity results remain reproducible. Pairs whose class is other,
+### conflict, or no_record get stratum NA and fall out of every stage 10 cell.
+###
 ### Usage
-###   Rscript 9a_did_units.R tasks     print the pairings and exit
-###   Rscript 9a_did_units.R           build every pairing
-###   Rscript 9a_did_units.R archive   copy completed output to /projects
+###   Rscript 9a_did_units.R tasks        print the pairings and exit
+###   Rscript 9a_did_units.R              build every pairing
+###   Rscript 9a_did_units.R restratify   thinning pairings, class stratum
+###   Rscript 9a_did_units.R archive      copy completed output to /projects
 ###
 ###   CA_PAIRINGS=UP_UNP,TP_UP         restrict to a subset
 ###   CA_OVERWRITE=1                   rebuild files that already exist
@@ -54,7 +66,9 @@ suppressPackageStartupMessages({
 })
 
 args <- commandArgs(trailingOnly = TRUE)
-mode <- if (length(args) && args[1] %in% c("tasks", "archive")) args[1] else "run"
+mode <- if (length(args) && args[1] %in% c("tasks", "archive", "restratify")) {
+  args[1]
+} else "run"
 OVERWRITE <- "overwrite" %in% args || nzchar(Sys.getenv("CA_OVERWRITE"))
 
 PAIRINGS <- ca_pairings$pairing
@@ -79,6 +93,96 @@ if (mode == "tasks") {
 
 if (mode == "archive") {
   ca_persist(ca_did_dir(), "did_panel", subdir = "work")
+  quit(save = "no")
+}
+
+
+# ---------------------------------------------------------------------------
+# RESTRATIFY
+# ---------------------------------------------------------------------------
+
+restratify_units <- function(pairing) {
+
+  p <- ca_did_units_path(pairing)
+  if (!file.exists(p)) stop("Missing units file: ", p)
+  if (!exists("ca_thin_event_class")) {
+    stop("ca_thin_event_class not in ca_config.R. Insert section 0.7a first.")
+  }
+
+  u <- as.data.frame(arrow::read_parquet(p))
+  for (v in names(u)) if (is.factor(u[[v]])) u[[v]] <- as.character(u[[v]])
+
+  # The intensity stratum is the input. On a first run it is the stratum
+  # column, on a rerun it was saved as stratum_knight.
+  if (!"stratum_knight" %in% names(u)) u$stratum_knight <- u$stratum
+
+  tr <- u[u$treat == 1L, c("pair_id", "pixel_id", "lulc", "cohort_year",
+                            "stratum_knight"), drop = FALSE]
+  if (anyDuplicated(tr$pair_id)) stop("More than one treated row in a pair.")
+  tr$intensity <- sub(" intensity$", "", tr$stratum_knight)
+
+  ev <- do.call(rbind, lapply(unique(tr$lulc), function(cl) {
+    ep <- ca_event_path("thin", cl)
+    if (!file.exists(ep)) stop("Missing stage 5a events: ", ep)
+    ids <- tr$pixel_id[tr$lulc == cl]
+    d <- as.data.frame(dplyr::collect(dplyr::select(dplyr::filter(
+      arrow::open_dataset(ep),
+      record_class == "treatment_LMH", pixel_id %in% ids),
+      pixel_id, event_year, key_value, class_value)))
+    if (nrow(d)) d$lulc <- cl
+    d
+  }))
+  ev$pixel_id <- as.integer(ev$pixel_id)
+
+  cls <- tr |>
+    dplyr::select(pair_id, lulc, pixel_id, cohort_year, intensity) |>
+    dplyr::left_join(ev, by = c("lulc", "pixel_id",
+                                "cohort_year" = "event_year"),
+                     relationship = "one-to-many") |>
+    dplyr::group_by(pair_id) |>
+    dplyr::summarise(thin_class = ca_thin_event_class(
+      key_value, class_value, dplyr::first(intensity)), .groups = "drop")
+
+  k <- match(u$pair_id, cls$pair_id)
+  u$thin_class <- cls$thin_class[k]
+  u$stratum <- unname(ca_thin_class_label[u$thin_class])
+
+  ca_log(pairing, ": intensity stratum by class, treated units")
+  print(table(intensity = u$stratum_knight[u$treat == 1L],
+              class = u$thin_class[u$treat == 1L], useNA = "ifany"))
+  ca_log("  pairs kept: ",
+         paste(names(ca_thin_class_label), table(factor(
+           u$thin_class[u$treat == 1L], levels = names(ca_thin_class_label))),
+           collapse = ", "),
+         ".  Pairs leaving both strata: ",
+         sum(is.na(u$stratum[u$treat == 1L])))
+
+  for (v in c("lulc", "stratum", "stratum_knight", "thin_class",
+              "analysis_group", "ecoregion_l3", "huc8", "eligibility",
+              "pairing", "arm", "config")) {
+    if (v %in% names(u)) u[[v]] <- factor(u[[v]])
+  }
+  tmp <- paste0(p, ".tmp")
+  arrow::write_parquet(arrow::as_arrow_table(u), tmp,
+                       compression = ca_io$compression)
+  file.rename(tmp, p)
+  ca_log("  rewrote ", basename(p))
+
+  s <- as.data.frame(table(stratum_knight = u$stratum_knight[u$treat == 1L],
+                           thin_class = u$thin_class[u$treat == 1L]),
+                     stringsAsFactors = FALSE)
+  s$pairing <- pairing
+  s[s$Freq > 0, c("pairing", "stratum_knight", "thin_class", "Freq")]
+}
+
+if (mode == "restratify") {
+  thin_pr <- intersect(PAIRINGS, ca_pairings$pairing[ca_pairings$arm == "thin"])
+  ca_log("Stage 9a restratify, pairings: ", paste(thin_pr, collapse = ", "))
+  s <- do.call(rbind, lapply(thin_pr, restratify_units))
+  names(s)[names(s) == "Freq"] <- "n_treated"
+  utils::write.csv(s, ca_meta("did_units_thin_class.csv"), row.names = FALSE)
+  ca_log("wrote meta/did_units_thin_class.csv")
+  ca_stamp("9a_did_units_restratify")
   quit(save = "no")
 }
 

@@ -1356,6 +1356,92 @@ ca_thin_is_eligible <- function(intensity) {
   intensity %in% ca_thin_intensity$label
 }
 
+# ---------------------------------------------------------------------------
+# 0.7a  THINNING CLASS, minor revision 2026-11-07 (R1.1, R1.2)
+# ---------------------------------------------------------------------------
+# The forest management arm is stratified by silvicultural class, not by Knight
+# intensity. Classes follow the SAF silviculture terminology (Silviculture
+# Instructors Subgroup, SAF Terminology Committee, 1994), the source of R1's
+# definition of thinning, with archive codes mapped through USFS (2013, Table 1)
+# and 14 CCR 913.3.
+#
+#   thin      "a cultural treatment made to reduce stand density of trees
+#             primarily to improve growth, enhance forest health, or recover
+#             potential mortality". Commercial and precommercial thinning.
+#   clearcut  "removal, in a single cutting, of all trees in the previous
+#             stand". Stand, patch, and two-aged clearcuts, with or without
+#             reserve trees.
+#   other     everything else. SAF treats seed-tree, shelterwood, overstory
+#             removal, coppice, and single-tree and group selection as distinct
+#             regeneration methods, and improvement, liberation, sanitation,
+#             and salvage cutting as intermediate treatments distinct from
+#             thinning. Non-density activities (pruning, yarding, hazard trees,
+#             site preparation) are not cutting methods at all.
+#
+# Thinning for Hazardous Fuels Reduction stays out. Knight classes it
+# VariableHML, so the record does not identify the removal, and stage 6 never
+# admitted it to T1 to T3. Adding it would require rematching (12a Part B0).
+#
+# WHAT CHANGES AND WHAT DOES NOT. Stages 5 to 8 are untouched. Stage 6 still
+# forms T1, T2, T3 from Knight intensity and stage 8 matched those pooled groups
+# against undisturbed forest of the same ownership. The class replaces intensity
+# as the stratum at 9a (mode restratify) and 9b (mode restratify), and stage 10
+# recovers each class by subsetting whole matched pairs, exactly as it recovered
+# intensity.
+#
+# WHICH RECORD SETS THE CLASS. The stage 6 rule. Same-pixel same-year treatment
+# records are one event, and the highest Knight intensity wins (ca_token_info),
+# which is the unit's intensity stratum. The class is read from the record or
+# records at that winning intensity. Lower-intensity records in the same year,
+# such as yarding or pruning beside a commercial thin, or a commercial thin
+# beside a clearcut, did not set the event at stage 6 and do not set the class
+# here. Records at the winning intensity that resolve to different classes
+# leave the event without a class, and the pair leaves both strata.
+
+ca_thin_class <- data.frame(
+  activity = c(
+    # thin
+    "Commercial Thin",
+    "Precommercial Thin",
+    # clearcut, FACTS (USFS 2013 codes 4111, 4113, 4115, 4117, 4175, 4177)
+    "Stand Clearcut (EA/RH/FH)",
+    "Stand Clearcut (w/ leave trees) (EA/RH/FH)",
+    "Patch Clearcut (EA/RH/FH)",
+    "Patch Clearcut (w/ leave trees) (EA/RH/FH)",
+    "Two-aged Patch Clearcut (w/res) (2A/RH/FH)",
+    "Two-aged Stand Clearcut (w/res) (2A/RH/FH)",
+    # clearcut, CAL FIRE
+    "Clear cut",
+    "Clearcut"),
+  class = c("thin", "thin",
+            rep("clearcut", 8)),
+  stringsAsFactors = FALSE
+)
+ca_thin_class$activity_key <- ca_norm_activity(ca_thin_class$activity)
+ca_thin_class <- ca_thin_class[!duplicated(ca_thin_class$activity_key), ]
+
+# Stratum labels written to the units and panels, in figure order.
+ca_thin_class_label <- c(thin = "Thinning", clearcut = "Clearcut") 
+
+ca_thin_classify <- function(key_value) {
+  out <- ca_thin_class$class[match(ca_norm_activity(key_value),
+                                   ca_thin_class$activity_key)]
+  out[is.na(out)] <- "other"
+  out
+}
+
+# One event. key_value and class_value are the cohort-year treatment_LMH
+# records of one pixel, intensity is its stage 6 stratum without the suffix
+# ("High", "Medium", "Low"). Returns thin, clearcut, other, conflict, or
+# no_record.
+ca_thin_event_class <- function(key_value, class_value, intensity) {
+  win <- !is.na(class_value) & class_value == intensity
+  if (!any(win)) return("no_record")
+  cls <- unique(ca_thin_classify(key_value[win]))
+  if (length(cls) > 1L) return("conflict")
+  cls
+}
+
 # Wildfire counterpart to ca_thin_rules. Added 2026-08-01, because nothing
 # stated the multi-event rule for fire and the omission would have let reburned
 # pixels enter F2, F3, and F4 with a contaminated post-event trajectory.
@@ -2140,11 +2226,17 @@ ca_pairings <- data.frame(
   # stratum cannot enter the exact set as it did in the submitted design. Each
   # pairing runs once and the strata are recovered by subsetting the matched
   # data at stage 10, which is where 10_2 L63 and 10_3 L62 already do it.
+  #
+  # Thinning strata revised 2026-11-07 (minor revision, R1.1 and R1.2). The
+  # Knight intensity strata "Low intensity,Medium intensity,High intensity"
+  # are replaced by the silvicultural classes of section 0.7a. Matching is
+  # unchanged. 9a_did_units.R restratify and 9b_did_panel.R restratify write
+  # the class into the units and panels, and stage 10 subsets on it.
   strata     = c(NA, NA,
                  "Low severity,Moderate severity,High severity",
                  "Low severity,Moderate severity,High severity",
-                 "Low intensity,Medium intensity,High intensity",
-                 "Low intensity,Medium intensity,High intensity"),
+                 paste(ca_thin_class_label, collapse = ","),
+                 paste(ca_thin_class_label, collapse = ",")),
   baseline_type = "business as usual",
   cgroup     = "never",
   staggered  = c(TRUE, TRUE, TRUE, TRUE, TRUE, TRUE),
@@ -3838,9 +3930,12 @@ ca_fig <- list(
   severity_colors  = c("Low severity"      = "#F6C667",
                        "Moderate severity" = "#E07A5F",
                        "High severity"     = "#8C2F39"),
-  intensity_colors = c("Low intensity"    = "#A8DADC",
-                       "Medium intensity" = "#457B9D",
-                       "High intensity"   = "#1D3557"),
+  ## Silvicultural class, minor revision 2026-11-10 (R1.1, R1.2). Replaced
+  ## intensity_colors, whose names set the thinning panels of Figure S6 and
+  ## which no figure reads any more. Same hues as the two upper intensity
+  ## levels were, so a class reads with the removal it represents.
+  thin_class_colors = c("Thinning" = "#457B9D",
+                        "Clearcut" = "#1D3557"),
   stage_colors     = c("Before matching" = "#4C72B0",
                        "After matching"  = "#C44E52"),
   
@@ -3865,8 +3960,8 @@ ca_fig <- list(
     ONP_UNP = "Offset programs",
     FP_UP   = "Wildfire, protected",
     FNP_UNP = "Wildfire, non-protected",
-    TP_UP   = "Thinning, protected",
-    TNP_UNP = "Thinning, non-protected"
+    TP_UP   = "Forest management, protected",
+    TNP_UNP = "Forest management, non-protected"
   ),
   
   coarsen_factor = 33L,
@@ -3935,37 +4030,55 @@ ca_fig1 <- list(
   lulc_stack  = c("Decid", "Mixed", "Everg"),
   lulc_colors = c(Decid = "#68ab5f", Mixed = "#b5c58f", Everg = "#1c5f2c"),
   lulc_legend = c(Decid = "Deciduous", Mixed = "Mixed", Everg = "Coniferous"),
-  dist_stack  = c("F2", "F3", "F4", "T1", "T2", "T3", "O", "U"),
+  ## FIGURE 1B, minor revision 2026-11-15 (R1.1, R1.2, decisions T4 and T5).
+  ## The forest management part of each bar keeps its total area and is
+  ## subdivided by silvicultural class, assigned per pixel at 11a through
+  ## ca_thin_event_class(). Other is other and conflict. Knight intensity
+  ## appears nowhere. The keys are the mgmt_class values of
+  ## meta/fig1_group_counts.csv. Greens for the two estimated classes, as
+  ## Revision 1 drew management, rather than the blues of
+  ## ca_fig$thin_class_colors, which would sit beside the light-blue
+  ## Undisturbed fill. Grey for Other.
+  dist_stack  = c("F2", "F3", "F4", "Thinning", "Clearcut", "Other", "O", "U"),
   dist_colors = c(F2 = "#fee0d2", F3 = "#fc9272", F4 = "#de2d26",
-                  T1 = "#e5f5e0", T2 = "#a1d99b", T3 = "#31a354",
+                  Thinning = "#74c476", Clearcut = "#006d2c",
+                  Other    = "#bdbdbd",
                   O  = "#edf8b1", U  = "#a6cee3"),
   dist_legend = c(F2 = "Fire, low",  F3 = "Fire, mid",  F4 = "Fire, high",
-                  T1 = "Thin, low",  T2 = "Thin, mid",  T3 = "Thin, high",
+                  Thinning = "Thinning", Clearcut = "Clearcutting",
+                  Other    = "Other management",
                   O  = "Offset",     U  = "Undisturbed"),
   y_limit     = c(0, 20),
   y_breaks    = seq(0, 20, by = 5),
-  base_text   = 24,
-  strip_text  = 16,
+  ## ONE FONT SIZE for every text element of Figure 1A and 1B: axis labels,
+  ## axis title, strips, legend, and panel titles. 16 pt is the size at which
+  ## the two-line strip "Eastern Cascades / Slopes and Foothills" fits a facet
+  ## of the 14 in device. Replaces base_text 24, strip_text 16, and the 18 pt
+  ## ownership axis text of Revision 1.
+  text_size   = 16,
   dev_width   = 14,
   dev_height  = 11,
   rel_heights = c(1.1, 1.3),
+  ## FIGURE S1, minor revision 2026-11-15. One forest management class per
+  ## ownership, MNP and MP, read from meta/figS1_map_mgmt.csv.gz, where 11a
+  ## takes the modal class after merging T1 to T3. The two colours are the
+  ## middle tones of the Revision 1 green (non-PAs) and purple (PAs) ramps.
   group_colors = c(
     UNP  = "#FFFF99", UP   = "#8DD3C7",
     ONP  = "#1F78B4",
     F2NP = "#FDBE85", F2P  = "#D7B5D8",
     F3NP = "#FD8D3C", F3P  = "#DF65B0",
     F4NP = "#D94701", F4P  = "#CE1256",
-    T1NP = "#BAE4B3", T1P  = "#CBC9E2",
-    T2NP = "#74C476", T2P  = "#9E9AC8",
-    T3NP = "#238B45", T3P  = "#6A51A3"),
+    MNP  = "#41AB5D", MP   = "#807DBA"),
   group_order = c("UNP", "UP", "ONP",
                   "F2NP", "F2P", "F3NP", "F3P", "F4NP", "F4P",
-                  "T1NP", "T1P", "T2NP", "T2P", "T3NP", "T3P"),
+                  "MNP", "MP"),
   s1_legend_pos    = c(0.0778, 0.469),
   s1_legend_just   = c(0, 1),
   s1_legend_width  = 27.4,
   s1_legend_height = 20.64,
-  s1_legend_text   = 13.92,
+  ## The Figure S1 legend text takes map_text_pt, so the map labels and the
+  ## legend share one font size. Revision 1 set the legend at 13.92 pt.
   land_fill = "#F7F7F7",
   boundary_color = "#000000",
   boundary_width = 0.225,
@@ -4029,9 +4142,16 @@ ca_fig2 <- list(
   own_shapes = c("Protected" = 19, "Non-protected" = 17),
   own_lines  = c("Protected" = "solid", "Non-protected" = "22"),
   
+  ## Severity keys serve Figure 3 and S3. Class keys serve Figure 4 and S4,
+  ## minor revision 2026-11-10. Clearcut takes the High styling and Thinning
+  ## the Moderate styling, so line type and shape keep reading as removal.
+  ## Legends list only the levels a figure draws, so the extra keys change
+  ## nothing on the wildfire figures.
   strat_order = c(
     "High_Protected", "Moderate_Protected", "Low_Protected",
-    "High_Non-protected", "Moderate_Non-protected", "Low_Non-protected"
+    "High_Non-protected", "Moderate_Non-protected", "Low_Non-protected",
+    "Clearcut_Protected", "Thinning_Protected",
+    "Clearcut_Non-protected", "Thinning_Non-protected"
   ),
   
   strat_labels = c(
@@ -4040,7 +4160,11 @@ ca_fig2 <- list(
     "Low_Protected"          = "Low, PAs",
     "High_Non-protected"     = "High, non-PAs",
     "Moderate_Non-protected" = "Moderate, non-PAs",
-    "Low_Non-protected"      = "Low, non-PAs"
+    "Low_Non-protected"      = "Low, non-PAs",
+    "Clearcut_Protected"     = "Clearcutting, PAs",
+    "Thinning_Protected"     = "Thinning, PAs",
+    "Clearcut_Non-protected" = "Clearcutting, non-PAs",
+    "Thinning_Non-protected" = "Thinning, non-PAs"
   ),
   
   strat_colors = c(
@@ -4049,7 +4173,11 @@ ca_fig2 <- list(
     "Low_Protected"          = "#fb6a4a",
     "High_Non-protected"     = "#08306b",
     "Moderate_Non-protected" = "#2171b5",
-    "Low_Non-protected"      = "#6baed6"
+    "Low_Non-protected"      = "#6baed6",
+    "Clearcut_Protected"     = "#67000d",
+    "Thinning_Protected"     = "#cb181d",
+    "Clearcut_Non-protected" = "#08306b",
+    "Thinning_Non-protected" = "#2171b5"
   ),
   
   strat_fills = c(
@@ -4058,7 +4186,11 @@ ca_fig2 <- list(
     "Low_Protected"          = "#fcbba1",
     "High_Non-protected"     = "#c6dbef",
     "Moderate_Non-protected" = "#c6dbef",
-    "Low_Non-protected"      = "#c6dbef"
+    "Low_Non-protected"      = "#c6dbef",
+    "Clearcut_Protected"     = "#fcbba1",
+    "Thinning_Protected"     = "#fcbba1",
+    "Clearcut_Non-protected" = "#c6dbef",
+    "Thinning_Non-protected" = "#c6dbef"
   ),
   
   strat_shapes = c(
@@ -4067,7 +4199,11 @@ ca_fig2 <- list(
     "Low_Protected"          = 5,
     "High_Non-protected"     = 1,
     "Moderate_Non-protected" = 2,
-    "Low_Non-protected"      = 5
+    "Low_Non-protected"      = 5,
+    "Clearcut_Protected"     = 1,
+    "Thinning_Protected"     = 2,
+    "Clearcut_Non-protected" = 1,
+    "Thinning_Non-protected" = 2
   ),
   
   strat_lines = c(
@@ -4076,7 +4212,11 @@ ca_fig2 <- list(
     "Low_Protected"          = "dotted",
     "High_Non-protected"     = "solid",
     "Moderate_Non-protected" = "dashed",
-    "Low_Non-protected"      = "dotted"
+    "Low_Non-protected"      = "dotted",
+    "Clearcut_Protected"     = "solid",
+    "Thinning_Protected"     = "dashed",
+    "Clearcut_Non-protected" = "solid",
+    "Thinning_Non-protected" = "dashed"
   ),
   
   axis_text    = 30,
@@ -4095,7 +4235,7 @@ ca_fig2 <- list(
   ribbon_alpha_strat = 0.18,
   
   dev_width    = 21,
-  dev_height   = 15,
+  dev_height   = 14,
   rel_heights  = c(1, 1, 0.25),
   plot_margin  = c(0.2, 0.6, 0.2, 0.2),
   
@@ -4106,11 +4246,16 @@ ca_fig2 <- list(
   flux_ylab_kg = expression("kgC m"^-2 ~ "yr"^-1),
   stock_ylab   = "%",
   
+  ## Drawn under the bottom row of Figures 2 to 5 and S2 to S5 from the minor
+  ## revision (R1, x-axis labels). The thinning arm now holds thinning and
+  ## clearcut, so the title names the treatment. Event time 0 is the canopy
+  ## loss detection year, one year before the FACTS accomplishment year
+  ## (section 0.11c). The Methods state that, so the axis stays plain.
   x_titles = c(
     pa     = "Year",
     offset = "Years since project commencement",
     fire   = "Years since wildfire",
-    thin   = "Years since thinning detection")
+    thin   = "Years since treatment")
 )
 
 # Points to the millimetres ggplot sizes text in.

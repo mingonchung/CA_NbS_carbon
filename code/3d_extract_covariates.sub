@@ -8,12 +8,19 @@
 #SBATCH --mem=64G
 #SBATCH --time=08:00:00
 #SBATCH --array=1-27%9
-#SBATCH --output=/home/%u/log/3d_extract_%A_%a.qlog
+#SBATCH --output=/home/mich9173/log/3d_extract_%A_%a.qlog
 
 # Nine layers by three forest classes. Confirm the array size with
 #   Rscript 3d_extract_covariates.R tasks
 # before submitting, since deactivating a layer shrinks the array rather than
-# leaving holes in it.
+# leaving holes in it. The task to layer mapping is written to
+# meta/task_table_static.csv by the tasks mode.
+#
+# PARTIAL RUNS. A single layer is submitted by overriding --array with its task
+# ids from that table. The November 2026 stage 6 rebuild needed ecoregion_l3
+# alone (tasks 7 to 9, Decid, Everg, Mixed), because 11a reads the ecoregion
+# code from the 3d extract and nothing else in Figure 1 needs stage 3d or 4b.
+#   sbatch --array=7-9 3d_extract_covariates.sub
 #
 # The array is unbalanced by design. Evergreen carries 95.6 million points
 # against 2.2 million for deciduous, so the six Evergreen zone tasks set the
@@ -23,14 +30,21 @@
 # Memory. A raster task holds one 95.6 million row coordinate matrix plus a
 # 10 million row extraction chunk. A zone task additionally builds a 2 million
 # point SpatVector per chunk. 64G covers both with headroom.
+#
+# ENVIRONMENT. Revised 2026-11-14 to the module block used by 5a, 5b and 6a.
+# The earlier `source /curc/sw/anaconda3/latest` under set -euo pipefail
+# depended on a fixed install path, and module paths of that kind have been
+# removed from Alpine before.
 
-set -euo pipefail
+module purge
+module load anaconda/2023.09
 
-mkdir -p /home/$USER/log
-
-source /curc/sw/anaconda3/latest
+source "$(conda info --base)/etc/profile.d/conda.sh"
 conda activate MC0617
 
-cd /home/$USER
+export CA_ARCHIVE=/projects/mich9173/CA_carbon
+export CA_SCRATCH=/scratch/alpine/mich9173/CA_carbon
+
+cd /home/mich9173
 
 Rscript 3d_extract_covariates.R

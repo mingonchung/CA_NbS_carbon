@@ -130,6 +130,9 @@
 ### Usage
 ###   Rscript 8b_aggregate_match.R            aggregate, rank, write, print
 ###   Rscript 8b_aggregate_match.R quiet      write without the console tables
+###   Rscript 8b_aggregate_match.R strata     balance by estimation stratum,
+###                                           thinning pairings (add "all" for
+###                                           wildfire too). See STRATA MODE
 
 rm(list = ls())
 
@@ -157,6 +160,170 @@ wmean <- function(x, w) {
   ok <- is.finite(x) & is.finite(w) & w > 0
   if (!any(ok)) return(NA_real_)
   sum(x[ok] * w[ok]) / sum(w[ok])
+}
+
+
+# ---------------------------------------------------------------------------
+# STRATA MODE, minor revision 2026-11-07 (R1.1, R1.2)
+# ---------------------------------------------------------------------------
+# Balance within each estimation stratum of the selected specification. Stage
+# 10 estimates the thinning arm by silvicultural class (ca_config.R section
+# 0.7a) by subsetting whole matched pairs, so identification of each class ATT
+# rests on balance inside that subset, which the pooled Table S3 rows do not
+# show. Nothing is rematched and nothing upstream is rewritten. The mode reads
+# the selected matched parquet for the covariates and the stage 9a units for
+# the stratum, joined on subclass and side, and writes one new table.
+#
+# STATISTICS, chosen to reproduce the pooled Table S3 convention.
+#   smd   (treated mean - control mean) / treated SD of the stratum. Both
+#         thinning pairings retained 100% of matchable treated units, so the
+#         matched treated SD is the unadjusted treated SD, the denominator 8b
+#         uses. The "All pairs" row therefore reproduces Table S3 for TP_UP and
+#         TNP_UNP and serves as the check. Fire pairings retained less, so
+#         their "All pairs" row differs slightly from Table S3.
+#   vr    treated variance / control variance.
+#   eCDF  mean and maximum absolute eCDF difference within each stage 8 level
+#         (win_key), averaged with treated-unit weights, as ecdf_mean_wavg and
+#         ecdf_max_wavg above.
+# Moments are computed over the pooled stratum sample, which equals the exact
+# pooling of level moments that pool_moments() performs.
+#
+# Pairs in neither class (stratum NA) are reported as "(neither class)" for
+# the internal record and enter no estimate.
+#
+# Writes match_summary_covariate_strata.csv to the stage 8 directory and meta/.
+#
+#   Rscript 8b_aggregate_match.R strata        thinning pairings
+#   Rscript 8b_aggregate_match.R strata all    thinning and wildfire pairings
+
+if ("strata" %in% args) {
+
+  ca_require(c("arrow"))
+  options(arrow.use_altrep = FALSE)
+
+  arms_in <- if ("all" %in% args) c("thin", "fire") else "thin"
+  prs <- ca_pairings$pairing[ca_pairings$arm %in% arms_in]
+
+  ecdf_stats <- function(x, tr) {
+    xt <- x[tr == 1L & is.finite(x)]
+    xc <- x[tr == 0L & is.finite(x)]
+    if (!length(xt) || !length(xc)) return(c(NA_real_, NA_real_))
+    g <- sort(unique(c(xt, xc)))
+    d <- abs(stats::ecdf(xt)(g) - stats::ecdf(xc)(g))
+    c(mean(d), max(d))
+  }
+
+  bal_one <- function(d, covs) {
+    lv <- split(seq_len(nrow(d)), d$win_key)
+    n_t_lv <- vapply(lv, function(i) sum(d$treat[i] == 1L), numeric(1))
+    do.call(rbind, lapply(covs, function(v) {
+      x  <- as.numeric(d[[v]])
+      xt <- x[d$treat == 1L]
+      xc <- x[d$treat == 0L]
+      e  <- vapply(lv, function(i) ecdf_stats(x[i], d$treat[i]), numeric(2))
+      sdt <- stats::sd(xt, na.rm = TRUE)
+      sdc <- stats::sd(xc, na.rm = TRUE)
+      data.frame(
+        covariate = v,
+        mean_treat = mean(xt, na.rm = TRUE), mean_ctrl = mean(xc, na.rm = TRUE),
+        sd_treat = sdt, sd_ctrl = sdc,
+        smd = if (is.finite(sdt) && sdt > 0)
+                (mean(xt, na.rm = TRUE) - mean(xc, na.rm = TRUE)) / sdt
+              else NA_real_,
+        vr = if (is.finite(sdc) && sdc > 0) (sdt / sdc)^2 else NA_real_,
+        ecdf_mean_wavg = wmean(e[1, ], n_t_lv),
+        ecdf_max_wavg  = wmean(e[2, ], n_t_lv),
+        stringsAsFactors = FALSE)
+    }))
+  }
+
+  out <- do.call(rbind, lapply(prs, function(pr) {
+
+    sel  <- ca_match_selected(pr)
+    covs <- ca_match[[paste0("continuous_", sel$arm)]]
+    if (is.null(covs)) stop("No covariate set for arm ", sel$arm)
+
+    pat <- sprintf("^matched_%s_%s_%s(_lev[0-9]+-[0-9]+)?\\.parquet$",
+                   pr, sel$arm, sel$config)
+    files <- sort(list.files(ca_match_dir(pr), pattern = pat,
+                             full.names = TRUE))
+    if (!length(files)) {
+      stop("No matched file for ", pr, " ", sel$arm, " ", sel$config,
+           " under ", ca_match_dir(pr), ". Restore work/match from /projects.")
+    }
+
+    m <- do.call(rbind, lapply(files, function(p) {
+      ds <- arrow::open_dataset(p)
+      need <- c("subclass", "treat", "win_key", covs)
+      miss <- setdiff(need, names(ds))
+      if (length(miss)) stop(basename(p), " lacks ", paste(miss, collapse = ", "))
+      as.data.frame(dplyr::collect(dplyr::select(ds, dplyr::all_of(need))))
+    }))
+    m$subclass <- as.character(m$subclass)
+    m$win_key  <- as.character(m$win_key)
+    m$treat    <- as.integer(m$treat)
+
+    u <- as.data.frame(dplyr::collect(dplyr::select(
+      arrow::open_dataset(ca_did_units_path(pr)), subclass, treat, stratum)))
+    u$subclass <- as.character(u$subclass)
+    u$treat    <- as.integer(u$treat)
+    u$stratum  <- as.character(u$stratum)
+
+    d <- dplyr::inner_join(m, u, by = c("subclass", "treat"))
+    if (nrow(d) != nrow(u)) {
+      stop(pr, ": ", nrow(u) - nrow(d), " unit rows have no matched row.")
+    }
+    d$stratum[is.na(d$stratum)] <- "(neither class)"
+
+    strata_lv <- c(trimws(strsplit(
+      ca_pairings$strata[ca_pairings$pairing == pr], ",")[[1]]),
+      "(neither class)")
+    groups <- c(list("All pairs" = d),
+                split(d, factor(d$stratum, levels = strata_lv)))
+
+    res <- do.call(rbind, lapply(names(groups), function(g) {
+      dg <- groups[[g]]
+      if (!nrow(dg)) return(NULL)
+      b <- bal_one(dg, covs)
+      cbind(data.frame(pairing = pr, arm = sel$arm, config = sel$config,
+                       stratum = g, n_pairs = sum(dg$treat == 1L),
+                       stringsAsFactors = FALSE), b)
+    }))
+    ca_log(pr, ": ", nrow(d) / 2, " pairs, strata ",
+           paste(unique(res$stratum), collapse = ", "))
+    res
+  }))
+
+  out$passes <- abs(out$smd) <= SEL$smd_max &
+                out$vr >= SEL$vr_window[1] & out$vr <= SEL$vr_window[2]
+
+  f1 <- file.path(ca_match_dir(), "match_summary_covariate_strata.csv")
+  utils::write.csv(out, f1, row.names = FALSE)
+  utils::write.csv(out, ca_meta("match_summary_covariate_strata.csv"),
+                   row.names = FALSE)
+  ca_log("wrote ", f1, " and meta/match_summary_covariate_strata.csv, ",
+         nrow(out), " rows")
+
+  cat("\n==== BALANCE BY STRATUM, SELECTED SPECIFICATION ====\n")
+  cat(sprintf("Pass: |SMD| <= %.2f and VR in [%.1f, %.1f] for every covariate.\n",
+              SEL$smd_max, SEL$vr_window[1], SEL$vr_window[2]))
+  print(as.data.frame(out |>
+    group_by(pairing, stratum) |>
+    summarise(n_pairs  = dplyr::first(n_pairs),
+              max_smd  = round(max(abs(smd), na.rm = TRUE), 3),
+              worst    = covariate[which.max(abs(smd))],
+              vr_min   = round(min(vr, na.rm = TRUE), 3),
+              vr_max   = round(max(vr, na.rm = TRUE), 3),
+              ecdf_max = round(max(ecdf_max_wavg, na.rm = TRUE), 3),
+              n_fail   = sum(!passes, na.rm = TRUE),
+              .groups = "drop") |>
+    arrange(match(pairing, prs),
+            match(stratum, c("All pairs", sort(unique(stratum)))))),
+    row.names = FALSE)
+
+  ca_stamp("8b_aggregate_match_strata")
+  ca_log("Stage 8b strata complete.")
+  quit(save = "no")
 }
 
 

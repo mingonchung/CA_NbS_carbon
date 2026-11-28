@@ -1,0 +1,400 @@
+"lulc","analysis_group","ecoregion_l3","thin_class","mgmt_class","n","status","arm","category","ownership","area_km2","ecoregion"
+"Decid","F2NP","01","","",207,"NP","fire","Wildfire","N",0.186299999999818,"Coast Range"
+"Decid","F2NP","04","","",239,"NP","fire","Wildfire","N",0.21509999999979,"Cascades"
+"Decid","F2NP","05","","",921,"NP","fire","Wildfire","N",0.828899999999191,"Sierra Nevada"
+"Decid","F2NP","06","","",9479,"NP","fire","Wildfire","N",8.53109999999167,NA
+"Decid","F2NP","08","","",264,"NP","fire","Wildfire","N",0.237599999999768,"S. California Mountains"
+"Decid","F2NP","09","","",35,"NP","fire","Wildfire","N",0.0314999999999693,"Eastern Cascades"
+"Decid","F2NP","13","","",7,"NP","fire","Wildfire","N",0.00629999999999385,NA
+"Decid","F2NP","78","","",2957,"NP","fire","Wildfire","N",2.6612999999974,"Klamath Mountains"
+"Decid","F2P","01","","",114,"P","fire","Wildfire","P",0.1025999999999,"Coast Range"
+"Decid","F2P","04","","",8,"P","fire","Wildfire","P",0.00719999999999297,"Cascades"
+"Decid","F2P","05","","",15748,"P","fire","Wildfire","P",14.1731999999862,"Sierra Nevada"
+"Decid","F2P","06","","",3188,"P","fire","Wildfire","P",2.8691999999972,NA
+"Decid","F2P","08","","",1082,"P","fire","Wildfire","P",0.973799999999049,"S. California Mountains"
+"Decid","F2P","09","","",55,"P","fire","Wildfire","P",0.0494999999999517,"Eastern Cascades"
+"Decid","F2P","13","","",161,"P","fire","Wildfire","P",0.144899999999859,NA
+"Decid","F2P","78","","",4869,"P","fire","Wildfire","P",4.38209999999572,"Klamath Mountains"
+"Decid","F2P","85","","",6,"P","fire","Wildfire","P",0.00539999999999473,NA
+"Decid","F3NP","01","","",120,"NP","fire","Wildfire","N",0.107999999999895,"Coast Range"
+"Decid","F3NP","04","","",340,"NP","fire","Wildfire","N",0.305999999999701,"Cascades"
+"Decid","F3NP","05","","",3011,"NP","fire","Wildfire","N",2.70989999999735,"Sierra Nevada"
+"Decid","F3NP","06","","",11497,"NP","fire","Wildfire","N",10.3472999999899,NA
+"Decid","F3NP","08","","",925,"NP","fire","Wildfire","N",0.832499999999187,"S. California Mountains"
+"Decid","F3NP","09","","",58,"NP","fire","Wildfire","N",0.052199999999949,"Eastern Cascades"
+"Decid","F3NP","13","","",45,"NP","fire","Wildfire","N",0.0404999999999605,NA
+"Decid","F3NP","78","","",9139,"NP","fire","Wildfire","N",8.22509999999197,"Klamath Mountains"
+"Decid","F3NP","85","","",17,"NP","fire","Wildfire","N",0.0152999999999851,NA
+"Decid","F3P","01","","",194,"P","fire","Wildfire","P",0.17459999999983,"Coast Range"
+"Decid","F3P","04","","",31,"P","fire","Wildfire","P",0.0278999999999728,"Cascades"
+"Decid","F3P","05","","",32078,"P","fire","Wildfire","P",28.8701999999718,"Sierra Nevada"
+"Decid","F3P","06","","",5807,"P","fire","Wildfire","P",5.2262999999949,NA
+"Decid","F3P","08","","",5444,"P","fire","Wildfire","P",4.89959999999522,"S. California Mountains"
+"Decid","F3P","09","","",43,"P","fire","Wildfire","P",0.0386999999999622,"Eastern Cascades"
+"Decid","F3P","13","","",372,"P","fire","Wildfire","P",0.334799999999673,NA
+"Decid","F3P","78","","",15880,"P","fire","Wildfire","P",14.291999999986,"Klamath Mountains"
+"Decid","F3P","80","","",13,"P","fire","Wildfire","P",0.0116999999999886,NA
+"Decid","F3P","85","","",28,"P","fire","Wildfire","P",0.0251999999999754,NA
+"Decid","F4NP","","","",1,"NP","fire","Wildfire","N",0.000899999999999121,"Statewide"
+"Decid","F4NP","01","","",36,"NP","fire","Wildfire","N",0.0323999999999684,"Coast Range"
+"Decid","F4NP","04","","",514,"NP","fire","Wildfire","N",0.462599999999548,"Cascades"
+"Decid","F4NP","05","","",2520,"NP","fire","Wildfire","N",2.26799999999779,"Sierra Nevada"
+"Decid","F4NP","06","","",4240,"NP","fire","Wildfire","N",3.81599999999627,NA
+"Decid","F4NP","08","","",1625,"NP","fire","Wildfire","N",1.46249999999857,"S. California Mountains"
+"Decid","F4NP","09","","",19,"NP","fire","Wildfire","N",0.0170999999999833,"Eastern Cascades"
+"Decid","F4NP","13","","",2,"NP","fire","Wildfire","N",0.00179999999999824,NA
+"Decid","F4NP","78","","",6457,"NP","fire","Wildfire","N",5.81129999999433,"Klamath Mountains"
+"Decid","F4NP","85","","",8,"NP","fire","Wildfire","N",0.00719999999999297,NA
+"Decid","F4P","01","","",54,"P","fire","Wildfire","P",0.0485999999999526,"Coast Range"
+"Decid","F4P","04","","",53,"P","fire","Wildfire","P",0.0476999999999534,"Cascades"
+"Decid","F4P","05","","",22326,"P","fire","Wildfire","P",20.0933999999804,"Sierra Nevada"
+"Decid","F4P","06","","",4917,"P","fire","Wildfire","P",4.42529999999568,NA
+"Decid","F4P","08","","",9499,"P","fire","Wildfire","P",8.54909999999165,"S. California Mountains"
+"Decid","F4P","09","","",34,"P","fire","Wildfire","P",0.0305999999999701,"Eastern Cascades"
+"Decid","F4P","13","","",215,"P","fire","Wildfire","P",0.193499999999811,NA
+"Decid","F4P","78","","",15772,"P","fire","Wildfire","P",14.1947999999861,"Klamath Mountains"
+"Decid","F4P","80","","",68,"P","fire","Wildfire","P",0.0611999999999403,NA
+"Decid","F4P","85","","",35,"P","fire","Wildfire","P",0.0314999999999693,NA
+"Decid","ONP","01","","",4181,"NP","offset","Offset","N",3.76289999999633,"Coast Range"
+"Decid","ONP","06","","",6,"NP","offset","Offset","N",0.00539999999999473,NA
+"Decid","ONP","78","","",12564,"NP","offset","Offset","N",11.307599999989,"Klamath Mountains"
+"Decid","OP","78","","",25,"P","offset","Offset","P",0.022499999999978,"Klamath Mountains"
+"Decid","T1P","05","other","Other",3,"P","thin","Thinning","P",0.00269999999999736,"Sierra Nevada"
+"Decid","T1P","08","other","Other",11,"P","thin","Thinning","P",0.00989999999999034,"S. California Mountains"
+"Decid","T1P","78","other","Other",38,"P","thin","Thinning","P",0.0341999999999666,"Klamath Mountains"
+"Decid","T2NP","01","other","Other",161,"NP","thin","Thinning","N",0.144899999999859,"Coast Range"
+"Decid","T2NP","01","thin","Thinning",14,"NP","thin","Thinning","N",0.0125999999999877,"Coast Range"
+"Decid","T2NP","05","other","Other",2,"NP","thin","Thinning","N",0.00179999999999824,"Sierra Nevada"
+"Decid","T2NP","05","thin","Thinning",12,"NP","thin","Thinning","N",0.0107999999999895,"Sierra Nevada"
+"Decid","T2NP","06","other","Other",15,"NP","thin","Thinning","N",0.0134999999999868,NA
+"Decid","T2NP","78","other","Other",428,"NP","thin","Thinning","N",0.385199999999624,"Klamath Mountains"
+"Decid","T2NP","78","thin","Thinning",48,"NP","thin","Thinning","N",0.0431999999999578,"Klamath Mountains"
+"Decid","T2P","05","thin","Thinning",11,"P","thin","Thinning","P",0.00989999999999034,"Sierra Nevada"
+"Decid","T2P","78","thin","Thinning",37,"P","thin","Thinning","P",0.0332999999999675,"Klamath Mountains"
+"Decid","T3NP","01","clearcut","Clearcut",497,"NP","thin","Thinning","N",0.447299999999563,"Coast Range"
+"Decid","T3NP","01","other","Other",72,"NP","thin","Thinning","N",0.0647999999999367,"Coast Range"
+"Decid","T3NP","04","clearcut","Clearcut",25,"NP","thin","Thinning","N",0.022499999999978,"Cascades"
+"Decid","T3NP","04","other","Other",101,"NP","thin","Thinning","N",0.0908999999999113,"Cascades"
+"Decid","T3NP","05","clearcut","Clearcut",6,"NP","thin","Thinning","N",0.00539999999999473,"Sierra Nevada"
+"Decid","T3NP","05","other","Other",93,"NP","thin","Thinning","N",0.0836999999999183,"Sierra Nevada"
+"Decid","T3NP","06","other","Other",2,"NP","thin","Thinning","N",0.00179999999999824,NA
+"Decid","T3NP","78","clearcut","Clearcut",150,"NP","thin","Thinning","N",0.134999999999868,"Klamath Mountains"
+"Decid","T3NP","78","other","Other",274,"NP","thin","Thinning","N",0.246599999999759,"Klamath Mountains"
+"Decid","T3P","05","clearcut","Clearcut",15,"P","thin","Thinning","P",0.0134999999999868,"Sierra Nevada"
+"Decid","T3P","78","clearcut","Clearcut",30,"P","thin","Thinning","P",0.0269999999999736,"Klamath Mountains"
+"Decid","T3P","78","other","Other",1,"P","thin","Thinning","P",0.000899999999999121,"Klamath Mountains"
+"Decid","UNP","","","",9,"NP","control","Undisturbed","N",0.00809999999999209,"Statewide"
+"Decid","UNP","01","","",75473,"NP","control","Undisturbed","N",67.9256999999337,"Coast Range"
+"Decid","UNP","04","","",8474,"NP","control","Undisturbed","N",7.62659999999256,"Cascades"
+"Decid","UNP","05","","",76299,"NP","control","Undisturbed","N",68.669099999933,"Sierra Nevada"
+"Decid","UNP","06","","",601198,"NP","control","Undisturbed","N",541.078199999472,NA
+"Decid","UNP","07","","",2335,"NP","control","Undisturbed","N",2.10149999999795,NA
+"Decid","UNP","08","","",5533,"NP","control","Undisturbed","N",4.97969999999514,"S. California Mountains"
+"Decid","UNP","09","","",3903,"NP","control","Undisturbed","N",3.51269999999657,"Eastern Cascades"
+"Decid","UNP","13","","",2993,"NP","control","Undisturbed","N",2.69369999999737,NA
+"Decid","UNP","78","","",232586,"NP","control","Undisturbed","N",209.327399999796,"Klamath Mountains"
+"Decid","UNP","80","","",5,"NP","control","Undisturbed","N",0.00449999999999561,NA
+"Decid","UNP","85","","",284,"NP","control","Undisturbed","N",0.25559999999975,NA
+"Decid","UP","","","",9,"P","pa","Undisturbed","P",0.00809999999999209,"Statewide"
+"Decid","UP","01","","",18927,"P","pa","Undisturbed","P",17.0342999999834,"Coast Range"
+"Decid","UP","04","","",5743,"P","pa","Undisturbed","P",5.16869999999495,"Cascades"
+"Decid","UP","05","","",110567,"P","pa","Undisturbed","P",99.5102999999029,"Sierra Nevada"
+"Decid","UP","06","","",67629,"P","pa","Undisturbed","P",60.8660999999406,NA
+"Decid","UP","07","","",239,"P","pa","Undisturbed","P",0.21509999999979,NA
+"Decid","UP","08","","",4384,"P","pa","Undisturbed","P",3.94559999999615,"S. California Mountains"
+"Decid","UP","09","","",6284,"P","pa","Undisturbed","P",5.65559999999448,"Eastern Cascades"
+"Decid","UP","13","","",45140,"P","pa","Undisturbed","P",40.6259999999603,NA
+"Decid","UP","78","","",58594,"P","pa","Undisturbed","P",52.7345999999485,"Klamath Mountains"
+"Decid","UP","80","","",151,"P","pa","Undisturbed","P",0.135899999999867,NA
+"Decid","UP","81","","",20,"P","pa","Undisturbed","P",0.0179999999999824,NA
+"Decid","UP","85","","",13,"P","pa","Undisturbed","P",0.0116999999999886,NA
+"Everg","F2NP","","","",47,"NP","fire","Wildfire","N",0.0422999999999587,"Statewide"
+"Everg","F2NP","01","","",42638,"NP","fire","Wildfire","N",38.3741999999625,"Coast Range"
+"Everg","F2NP","04","","",51699,"NP","fire","Wildfire","N",46.5290999999546,"Cascades"
+"Everg","F2NP","05","","",100425,"NP","fire","Wildfire","N",90.3824999999118,"Sierra Nevada"
+"Everg","F2NP","06","","",165960,"NP","fire","Wildfire","N",149.363999999854,NA
+"Everg","F2NP","08","","",14682,"NP","fire","Wildfire","N",13.2137999999871,"S. California Mountains"
+"Everg","F2NP","09","","",14856,"NP","fire","Wildfire","N",13.3703999999869,"Eastern Cascades"
+"Everg","F2NP","13","","",768,"NP","fire","Wildfire","N",0.691199999999325,NA
+"Everg","F2NP","14","","",69,"NP","fire","Wildfire","N",0.0620999999999394,NA
+"Everg","F2NP","78","","",106280,"NP","fire","Wildfire","N",95.6519999999066,"Klamath Mountains"
+"Everg","F2NP","80","","",62,"NP","fire","Wildfire","N",0.0557999999999455,NA
+"Everg","F2NP","81","","",6,"NP","fire","Wildfire","N",0.00539999999999473,NA
+"Everg","F2NP","85","","",7581,"NP","fire","Wildfire","N",6.82289999999334,NA
+"Everg","F2P","","","",27,"P","fire","Wildfire","P",0.0242999999999763,"Statewide"
+"Everg","F2P","01","","",28699,"P","fire","Wildfire","P",25.8290999999748,"Coast Range"
+"Everg","F2P","04","","",127252,"P","fire","Wildfire","P",114.526799999888,"Cascades"
+"Everg","F2P","05","","",817292,"P","fire","Wildfire","P",735.562799999282,"Sierra Nevada"
+"Everg","F2P","06","","",70939,"P","fire","Wildfire","P",63.8450999999377,NA
+"Everg","F2P","08","","",162314,"P","fire","Wildfire","P",146.082599999857,"S. California Mountains"
+"Everg","F2P","09","","",42227,"P","fire","Wildfire","P",38.0042999999629,"Eastern Cascades"
+"Everg","F2P","13","","",22326,"P","fire","Wildfire","P",20.0933999999804,NA
+"Everg","F2P","14","","",514,"P","fire","Wildfire","P",0.462599999999548,NA
+"Everg","F2P","78","","",739302,"P","fire","Wildfire","P",665.371799999351,"Klamath Mountains"
+"Everg","F2P","80","","",710,"P","fire","Wildfire","P",0.638999999999376,NA
+"Everg","F2P","81","","",3,"P","fire","Wildfire","P",0.00269999999999736,NA
+"Everg","F2P","85","","",2089,"P","fire","Wildfire","P",1.88009999999816,NA
+"Everg","F3NP","","","",171,"NP","fire","Wildfire","N",0.15389999999985,"Statewide"
+"Everg","F3NP","01","","",55720,"NP","fire","Wildfire","N",50.147999999951,"Coast Range"
+"Everg","F3NP","04","","",110268,"NP","fire","Wildfire","N",99.2411999999031,"Cascades"
+"Everg","F3NP","05","","",229613,"NP","fire","Wildfire","N",206.651699999798,"Sierra Nevada"
+"Everg","F3NP","06","","",275948,"NP","fire","Wildfire","N",248.353199999758,NA
+"Everg","F3NP","08","","",37799,"NP","fire","Wildfire","N",34.0190999999668,"S. California Mountains"
+"Everg","F3NP","09","","",35585,"NP","fire","Wildfire","N",32.0264999999687,"Eastern Cascades"
+"Everg","F3NP","13","","",1739,"NP","fire","Wildfire","N",1.56509999999847,NA
+"Everg","F3NP","14","","",366,"NP","fire","Wildfire","N",0.329399999999678,NA
+"Everg","F3NP","78","","",189032,"NP","fire","Wildfire","N",170.128799999834,"Klamath Mountains"
+"Everg","F3NP","80","","",257,"NP","fire","Wildfire","N",0.231299999999774,NA
+"Everg","F3NP","81","","",13,"NP","fire","Wildfire","N",0.0116999999999886,NA
+"Everg","F3NP","85","","",13686,"NP","fire","Wildfire","N",12.317399999988,NA
+"Everg","F3P","","","",119,"P","fire","Wildfire","P",0.107099999999895,"Statewide"
+"Everg","F3P","01","","",42953,"P","fire","Wildfire","P",38.6576999999623,"Coast Range"
+"Everg","F3P","04","","",316154,"P","fire","Wildfire","P",284.538599999722,"Cascades"
+"Everg","F3P","05","","",1645000,"P","fire","Wildfire","P",1480.49999999855,"Sierra Nevada"
+"Everg","F3P","06","","",170704,"P","fire","Wildfire","P",153.63359999985,NA
+"Everg","F3P","08","","",432236,"P","fire","Wildfire","P",389.01239999962,"S. California Mountains"
+"Everg","F3P","09","","",108193,"P","fire","Wildfire","P",97.3736999999049,"Eastern Cascades"
+"Everg","F3P","13","","",48952,"P","fire","Wildfire","P",44.056799999957,NA
+"Everg","F3P","14","","",4143,"P","fire","Wildfire","P",3.72869999999636,NA
+"Everg","F3P","78","","",1329463,"P","fire","Wildfire","P",1196.51669999883,"Klamath Mountains"
+"Everg","F3P","80","","",2770,"P","fire","Wildfire","P",2.49299999999757,NA
+"Everg","F3P","81","","",35,"P","fire","Wildfire","P",0.0314999999999693,NA
+"Everg","F3P","85","","",14188,"P","fire","Wildfire","P",12.7691999999875,NA
+"Everg","F4NP","","","",244,"NP","fire","Wildfire","N",0.219599999999786,"Statewide"
+"Everg","F4NP","01","","",50560,"NP","fire","Wildfire","N",45.5039999999556,"Coast Range"
+"Everg","F4NP","04","","",143247,"NP","fire","Wildfire","N",128.922299999874,"Cascades"
+"Everg","F4NP","05","","",353336,"NP","fire","Wildfire","N",318.00239999969,"Sierra Nevada"
+"Everg","F4NP","06","","",188006,"NP","fire","Wildfire","N",169.205399999835,NA
+"Everg","F4NP","08","","",52614,"NP","fire","Wildfire","N",47.3525999999538,"S. California Mountains"
+"Everg","F4NP","09","","",34283,"NP","fire","Wildfire","N",30.8546999999699,"Eastern Cascades"
+"Everg","F4NP","13","","",657,"NP","fire","Wildfire","N",0.591299999999423,NA
+"Everg","F4NP","14","","",127,"NP","fire","Wildfire","N",0.114299999999888,NA
+"Everg","F4NP","78","","",246042,"NP","fire","Wildfire","N",221.437799999784,"Klamath Mountains"
+"Everg","F4NP","80","","",1,"NP","fire","Wildfire","N",0.000899999999999121,NA
+"Everg","F4NP","81","","",20,"NP","fire","Wildfire","N",0.0179999999999824,NA
+"Everg","F4NP","85","","",3261,"NP","fire","Wildfire","N",2.93489999999714,NA
+"Everg","F4P","","","",77,"P","fire","Wildfire","P",0.0692999999999323,"Statewide"
+"Everg","F4P","01","","",68495,"P","fire","Wildfire","P",61.6454999999398,"Coast Range"
+"Everg","F4P","04","","",347406,"P","fire","Wildfire","P",312.665399999695,"Cascades"
+"Everg","F4P","05","","",1687705,"P","fire","Wildfire","P",1518.93449999852,"Sierra Nevada"
+"Everg","F4P","06","","",142172,"P","fire","Wildfire","P",127.954799999875,NA
+"Everg","F4P","08","","",607851,"P","fire","Wildfire","P",547.065899999466,"S. California Mountains"
+"Everg","F4P","09","","",60523,"P","fire","Wildfire","P",54.4706999999468,"Eastern Cascades"
+"Everg","F4P","13","","",14434,"P","fire","Wildfire","P",12.9905999999873,NA
+"Everg","F4P","14","","",1132,"P","fire","Wildfire","P",1.01879999999901,NA
+"Everg","F4P","78","","",1975925,"P","fire","Wildfire","P",1778.33249999826,"Klamath Mountains"
+"Everg","F4P","80","","",853,"P","fire","Wildfire","P",0.767699999999251,NA
+"Everg","F4P","81","","",260,"P","fire","Wildfire","P",0.233999999999772,NA
+"Everg","F4P","85","","",15048,"P","fire","Wildfire","P",13.5431999999868,NA
+"Everg","ONP","","","",14,"NP","offset","Offset","N",0.0125999999999877,"Statewide"
+"Everg","ONP","01","","",265159,"NP","offset","Offset","N",238.643099999767,"Coast Range"
+"Everg","ONP","04","","",21517,"NP","offset","Offset","N",19.3652999999811,"Cascades"
+"Everg","ONP","06","","",6087,"NP","offset","Offset","N",5.47829999999465,NA
+"Everg","ONP","09","","",4,"NP","offset","Offset","N",0.00359999999999649,"Eastern Cascades"
+"Everg","ONP","78","","",279935,"NP","offset","Offset","N",251.941499999754,"Klamath Mountains"
+"Everg","OP","01","","",592,"P","offset","Offset","P",0.53279999999948,"Coast Range"
+"Everg","OP","04","","",44,"P","offset","Offset","P",0.0395999999999613,"Cascades"
+"Everg","OP","06","","",10,"P","offset","Offset","P",0.00899999999999121,NA
+"Everg","OP","78","","",1386,"P","offset","Offset","P",1.24739999999878,"Klamath Mountains"
+"Everg","T1NP","01","other","Other",75,"NP","thin","Thinning","N",0.0674999999999341,"Coast Range"
+"Everg","T1NP","04","other","Other",35,"NP","thin","Thinning","N",0.0314999999999693,"Cascades"
+"Everg","T1NP","05","other","Other",831,"NP","thin","Thinning","N",0.74789999999927,"Sierra Nevada"
+"Everg","T1NP","08","other","Other",29,"NP","thin","Thinning","N",0.0260999999999745,"S. California Mountains"
+"Everg","T1NP","09","other","Other",3,"NP","thin","Thinning","N",0.00269999999999736,"Eastern Cascades"
+"Everg","T1NP","78","other","Other",198,"NP","thin","Thinning","N",0.178199999999826,"Klamath Mountains"
+"Everg","T1P","04","other","Other",4323,"P","thin","Thinning","P",3.8906999999962,"Cascades"
+"Everg","T1P","05","other","Other",1762,"P","thin","Thinning","P",1.58579999999845,"Sierra Nevada"
+"Everg","T1P","06","other","Other",1,"P","thin","Thinning","P",0.000899999999999121,NA
+"Everg","T1P","08","other","Other",1964,"P","thin","Thinning","P",1.76759999999827,"S. California Mountains"
+"Everg","T1P","09","other","Other",4837,"P","thin","Thinning","P",4.35329999999575,"Eastern Cascades"
+"Everg","T1P","78","other","Other",1562,"P","thin","Thinning","P",1.40579999999863,"Klamath Mountains"
+"Everg","T1P","85","other","Other",1,"P","thin","Thinning","P",0.000899999999999121,NA
+"Everg","T2NP","","thin","Thinning",2,"NP","thin","Thinning","N",0.00179999999999824,"Statewide"
+"Everg","T2NP","01","other","Other",45255,"NP","thin","Thinning","N",40.7294999999602,"Coast Range"
+"Everg","T2NP","01","thin","Thinning",2008,"NP","thin","Thinning","N",1.80719999999824,"Coast Range"
+"Everg","T2NP","04","conflict","Other",32,"NP","thin","Thinning","N",0.0287999999999719,"Cascades"
+"Everg","T2NP","04","other","Other",21890,"NP","thin","Thinning","N",19.7009999999808,"Cascades"
+"Everg","T2NP","04","thin","Thinning",11450,"NP","thin","Thinning","N",10.3049999999899,"Cascades"
+"Everg","T2NP","05","conflict","Other",105,"NP","thin","Thinning","N",0.0944999999999078,"Sierra Nevada"
+"Everg","T2NP","05","other","Other",25930,"NP","thin","Thinning","N",23.3369999999772,"Sierra Nevada"
+"Everg","T2NP","05","thin","Thinning",8154,"NP","thin","Thinning","N",7.33859999999284,"Sierra Nevada"
+"Everg","T2NP","06","other","Other",485,"NP","thin","Thinning","N",0.436499999999574,NA
+"Everg","T2NP","06","thin","Thinning",12,"NP","thin","Thinning","N",0.0107999999999895,NA
+"Everg","T2NP","08","thin","Thinning",1,"NP","thin","Thinning","N",0.000899999999999121,"S. California Mountains"
+"Everg","T2NP","09","other","Other",2372,"NP","thin","Thinning","N",2.13479999999792,"Eastern Cascades"
+"Everg","T2NP","09","thin","Thinning",1887,"NP","thin","Thinning","N",1.69829999999834,"Eastern Cascades"
+"Everg","T2NP","13","other","Other",4,"NP","thin","Thinning","N",0.00359999999999649,NA
+"Everg","T2NP","13","thin","Thinning",2,"NP","thin","Thinning","N",0.00179999999999824,NA
+"Everg","T2NP","78","other","Other",13051,"NP","thin","Thinning","N",11.7458999999885,"Klamath Mountains"
+"Everg","T2NP","78","thin","Thinning",3486,"NP","thin","Thinning","N",3.13739999999694,"Klamath Mountains"
+"Everg","T2P","01","other","Other",4995,"P","thin","Thinning","P",4.49549999999561,"Coast Range"
+"Everg","T2P","01","thin","Thinning",131,"P","thin","Thinning","P",0.117899999999885,"Coast Range"
+"Everg","T2P","04","conflict","Other",29,"P","thin","Thinning","P",0.0260999999999745,"Cascades"
+"Everg","T2P","04","other","Other",2613,"P","thin","Thinning","P",2.3516999999977,"Cascades"
+"Everg","T2P","04","thin","Thinning",146822,"P","thin","Thinning","P",132.139799999871,"Cascades"
+"Everg","T2P","05","conflict","Other",9,"P","thin","Thinning","P",0.00809999999999209,"Sierra Nevada"
+"Everg","T2P","05","other","Other",2101,"P","thin","Thinning","P",1.89089999999815,"Sierra Nevada"
+"Everg","T2P","05","thin","Thinning",73536,"P","thin","Thinning","P",66.1823999999354,"Sierra Nevada"
+"Everg","T2P","06","thin","Thinning",1,"P","thin","Thinning","P",0.000899999999999121,NA
+"Everg","T2P","08","thin","Thinning",315,"P","thin","Thinning","P",0.283499999999723,"S. California Mountains"
+"Everg","T2P","09","other","Other",17,"P","thin","Thinning","P",0.0152999999999851,"Eastern Cascades"
+"Everg","T2P","09","thin","Thinning",13493,"P","thin","Thinning","P",12.1436999999881,"Eastern Cascades"
+"Everg","T2P","13","thin","Thinning",71,"P","thin","Thinning","P",0.0638999999999376,NA
+"Everg","T2P","78","other","Other",682,"P","thin","Thinning","P",0.613799999999401,"Klamath Mountains"
+"Everg","T2P","78","thin","Thinning",7176,"P","thin","Thinning","P",6.4583999999937,"Klamath Mountains"
+"Everg","T3NP","","clearcut","Clearcut",2,"NP","thin","Thinning","N",0.00179999999999824,"Statewide"
+"Everg","T3NP","","other","Other",1,"NP","thin","Thinning","N",0.000899999999999121,"Statewide"
+"Everg","T3NP","01","clearcut","Clearcut",129487,"NP","thin","Thinning","N",116.538299999886,"Coast Range"
+"Everg","T3NP","01","conflict","Other",6,"NP","thin","Thinning","N",0.00539999999999473,"Coast Range"
+"Everg","T3NP","01","other","Other",46369,"NP","thin","Thinning","N",41.7320999999593,"Coast Range"
+"Everg","T3NP","04","clearcut","Clearcut",68131,"NP","thin","Thinning","N",61.3178999999401,"Cascades"
+"Everg","T3NP","04","conflict","Other",2,"NP","thin","Thinning","N",0.00179999999999824,"Cascades"
+"Everg","T3NP","04","other","Other",12001,"NP","thin","Thinning","N",10.8008999999895,"Cascades"
+"Everg","T3NP","05","clearcut","Clearcut",16148,"NP","thin","Thinning","N",14.5331999999858,"Sierra Nevada"
+"Everg","T3NP","05","other","Other",18237,"NP","thin","Thinning","N",16.413299999984,"Sierra Nevada"
+"Everg","T3NP","06","clearcut","Clearcut",188,"NP","thin","Thinning","N",0.169199999999835,NA
+"Everg","T3NP","06","other","Other",447,"NP","thin","Thinning","N",0.402299999999607,NA
+"Everg","T3NP","09","clearcut","Clearcut",2237,"NP","thin","Thinning","N",2.01329999999803,"Eastern Cascades"
+"Everg","T3NP","09","other","Other",6699,"NP","thin","Thinning","N",6.02909999999411,"Eastern Cascades"
+"Everg","T3NP","13","other","Other",48,"NP","thin","Thinning","N",0.0431999999999578,NA
+"Everg","T3NP","78","clearcut","Clearcut",51140,"NP","thin","Thinning","N",46.0259999999551,"Klamath Mountains"
+"Everg","T3NP","78","conflict","Other",6,"NP","thin","Thinning","N",0.00539999999999473,"Klamath Mountains"
+"Everg","T3NP","78","other","Other",17619,"NP","thin","Thinning","N",15.8570999999845,"Klamath Mountains"
+"Everg","T3P","01","clearcut","Clearcut",1176,"P","thin","Thinning","P",1.05839999999897,"Coast Range"
+"Everg","T3P","01","other","Other",829,"P","thin","Thinning","P",0.746099999999272,"Coast Range"
+"Everg","T3P","04","clearcut","Clearcut",13577,"P","thin","Thinning","P",12.2192999999881,"Cascades"
+"Everg","T3P","04","conflict","Other",303,"P","thin","Thinning","P",0.272699999999734,"Cascades"
+"Everg","T3P","04","other","Other",7931,"P","thin","Thinning","P",7.13789999999303,"Cascades"
+"Everg","T3P","05","clearcut","Clearcut",5493,"P","thin","Thinning","P",4.94369999999517,"Sierra Nevada"
+"Everg","T3P","05","conflict","Other",480,"P","thin","Thinning","P",0.431999999999578,"Sierra Nevada"
+"Everg","T3P","05","other","Other",8818,"P","thin","Thinning","P",7.93619999999225,"Sierra Nevada"
+"Everg","T3P","06","clearcut","Clearcut",1,"P","thin","Thinning","P",0.000899999999999121,NA
+"Everg","T3P","09","clearcut","Clearcut",1379,"P","thin","Thinning","P",1.24109999999879,"Eastern Cascades"
+"Everg","T3P","09","conflict","Other",100,"P","thin","Thinning","P",0.0899999999999122,"Eastern Cascades"
+"Everg","T3P","09","other","Other",1337,"P","thin","Thinning","P",1.20329999999883,"Eastern Cascades"
+"Everg","T3P","78","clearcut","Clearcut",6301,"P","thin","Thinning","P",5.67089999999446,"Klamath Mountains"
+"Everg","T3P","78","conflict","Other",56,"P","thin","Thinning","P",0.0503999999999508,"Klamath Mountains"
+"Everg","T3P","78","other","Other",2133,"P","thin","Thinning","P",1.91969999999813,"Klamath Mountains"
+"Everg","UNP","","","",2226,"NP","control","Undisturbed","N",2.00339999999804,"Statewide"
+"Everg","UNP","01","","",3542161,"NP","control","Undisturbed","N",3187.94489999689,"Coast Range"
+"Everg","UNP","04","","",1156085,"NP","control","Undisturbed","N",1040.47649999898,"Cascades"
+"Everg","UNP","05","","",2713197,"NP","control","Undisturbed","N",2441.87729999762,"Sierra Nevada"
+"Everg","UNP","06","","",3017106,"NP","control","Undisturbed","N",2715.39539999735,NA
+"Everg","UNP","07","","",5106,"NP","control","Undisturbed","N",4.59539999999551,NA
+"Everg","UNP","08","","",177224,"NP","control","Undisturbed","N",159.501599999844,"S. California Mountains"
+"Everg","UNP","09","","",473719,"NP","control","Undisturbed","N",426.347099999584,"Eastern Cascades"
+"Everg","UNP","13","","",40223,"NP","control","Undisturbed","N",36.2006999999647,NA
+"Everg","UNP","14","","",952,"NP","control","Undisturbed","N",0.856799999999164,NA
+"Everg","UNP","78","","",2995834,"NP","control","Undisturbed","N",2696.25059999737,"Klamath Mountains"
+"Everg","UNP","80","","",5699,"NP","control","Undisturbed","N",5.12909999999499,NA
+"Everg","UNP","81","","",55,"NP","control","Undisturbed","N",0.0494999999999517,NA
+"Everg","UNP","85","","",22057,"NP","control","Undisturbed","N",19.8512999999806,NA
+"Everg","UP","","","",2544,"P","pa","Undisturbed","P",2.28959999999776,"Statewide"
+"Everg","UP","01","","",1455745,"P","pa","Undisturbed","P",1310.17049999872,"Coast Range"
+"Everg","UP","04","","",2582449,"P","pa","Undisturbed","P",2324.20409999773,"Cascades"
+"Everg","UP","05","","",10203210,"P","pa","Undisturbed","P",9182.88899999104,"Sierra Nevada"
+"Everg","UP","06","","",506048,"P","pa","Undisturbed","P",455.443199999555,NA
+"Everg","UP","07","","",338,"P","pa","Undisturbed","P",0.304199999999703,NA
+"Everg","UP","08","","",1173552,"P","pa","Undisturbed","P",1056.19679999897,"S. California Mountains"
+"Everg","UP","09","","",1669389,"P","pa","Undisturbed","P",1502.45009999853,"Eastern Cascades"
+"Everg","UP","13","","",1270575,"P","pa","Undisturbed","P",1143.51749999888,NA
+"Everg","UP","14","","",203649,"P","pa","Undisturbed","P",183.284099999821,NA
+"Everg","UP","78","","",4901029,"P","pa","Undisturbed","P",4410.92609999569,"Klamath Mountains"
+"Everg","UP","80","","",7742,"P","pa","Undisturbed","P",6.9677999999932,NA
+"Everg","UP","81","","",15479,"P","pa","Undisturbed","P",13.9310999999864,NA
+"Everg","UP","85","","",22852,"P","pa","Undisturbed","P",20.5667999999799,NA
+"Mixed","F2NP","01","","",705,"NP","fire","Wildfire","N",0.634499999999381,"Coast Range"
+"Mixed","F2NP","04","","",2,"NP","fire","Wildfire","N",0.00179999999999824,"Cascades"
+"Mixed","F2NP","05","","",409,"NP","fire","Wildfire","N",0.368099999999641,"Sierra Nevada"
+"Mixed","F2NP","06","","",83296,"NP","fire","Wildfire","N",74.9663999999268,NA
+"Mixed","F2NP","08","","",13413,"NP","fire","Wildfire","N",12.0716999999882,"S. California Mountains"
+"Mixed","F2NP","78","","",1485,"NP","fire","Wildfire","N",1.3364999999987,"Klamath Mountains"
+"Mixed","F2NP","81","","",22,"NP","fire","Wildfire","N",0.0197999999999807,NA
+"Mixed","F2NP","85","","",18802,"NP","fire","Wildfire","N",16.9217999999835,NA
+"Mixed","F2P","01","","",526,"P","fire","Wildfire","P",0.473399999999538,"Coast Range"
+"Mixed","F2P","05","","",1011,"P","fire","Wildfire","P",0.909899999999112,"Sierra Nevada"
+"Mixed","F2P","06","","",20691,"P","fire","Wildfire","P",18.6218999999818,NA
+"Mixed","F2P","08","","",69872,"P","fire","Wildfire","P",62.8847999999386,"S. California Mountains"
+"Mixed","F2P","14","","",13,"P","fire","Wildfire","P",0.0116999999999886,NA
+"Mixed","F2P","78","","",426,"P","fire","Wildfire","P",0.383399999999626,"Klamath Mountains"
+"Mixed","F2P","81","","",7,"P","fire","Wildfire","P",0.00629999999999385,NA
+"Mixed","F2P","85","","",8153,"P","fire","Wildfire","P",7.33769999999284,NA
+"Mixed","F3NP","01","","",460,"NP","fire","Wildfire","N",0.413999999999596,"Coast Range"
+"Mixed","F3NP","04","","",2,"NP","fire","Wildfire","N",0.00179999999999824,"Cascades"
+"Mixed","F3NP","05","","",1428,"NP","fire","Wildfire","N",1.28519999999875,"Sierra Nevada"
+"Mixed","F3NP","06","","",136977,"NP","fire","Wildfire","N",123.27929999988,NA
+"Mixed","F3NP","08","","",30940,"NP","fire","Wildfire","N",27.8459999999728,"S. California Mountains"
+"Mixed","F3NP","14","","",34,"NP","fire","Wildfire","N",0.0305999999999701,NA
+"Mixed","F3NP","78","","",4650,"NP","fire","Wildfire","N",4.18499999999591,"Klamath Mountains"
+"Mixed","F3NP","81","","",121,"NP","fire","Wildfire","N",0.108899999999894,NA
+"Mixed","F3NP","85","","",37241,"NP","fire","Wildfire","N",33.5168999999673,NA
+"Mixed","F3P","01","","",1098,"P","fire","Wildfire","P",0.988199999999035,"Coast Range"
+"Mixed","F3P","05","","",3055,"P","fire","Wildfire","P",2.74949999999732,"Sierra Nevada"
+"Mixed","F3P","06","","",50584,"P","fire","Wildfire","P",45.5255999999556,NA
+"Mixed","F3P","08","","",285226,"P","fire","Wildfire","P",256.703399999749,"S. California Mountains"
+"Mixed","F3P","14","","",81,"P","fire","Wildfire","P",0.0728999999999288,NA
+"Mixed","F3P","78","","",1324,"P","fire","Wildfire","P",1.19159999999884,"Klamath Mountains"
+"Mixed","F3P","81","","",81,"P","fire","Wildfire","P",0.0728999999999288,NA
+"Mixed","F3P","85","","",37982,"P","fire","Wildfire","P",34.1837999999666,NA
+"Mixed","F4NP","01","","",86,"NP","fire","Wildfire","N",0.0773999999999244,"Coast Range"
+"Mixed","F4NP","05","","",1082,"NP","fire","Wildfire","N",0.973799999999049,"Sierra Nevada"
+"Mixed","F4NP","06","","",61752,"NP","fire","Wildfire","N",55.5767999999457,NA
+"Mixed","F4NP","08","","",28077,"NP","fire","Wildfire","N",25.2692999999753,"S. California Mountains"
+"Mixed","F4NP","14","","",58,"NP","fire","Wildfire","N",0.052199999999949,NA
+"Mixed","F4NP","78","","",2489,"NP","fire","Wildfire","N",2.24009999999781,"Klamath Mountains"
+"Mixed","F4NP","81","","",102,"NP","fire","Wildfire","N",0.0917999999999104,NA
+"Mixed","F4NP","85","","",17027,"NP","fire","Wildfire","N",15.324299999985,NA
+"Mixed","F4P","01","","",355,"P","fire","Wildfire","P",0.319499999999688,"Coast Range"
+"Mixed","F4P","05","","",1333,"P","fire","Wildfire","P",1.19969999999883,"Sierra Nevada"
+"Mixed","F4P","06","","",34546,"P","fire","Wildfire","P",31.0913999999696,NA
+"Mixed","F4P","08","","",367419,"P","fire","Wildfire","P",330.677099999677,"S. California Mountains"
+"Mixed","F4P","14","","",91,"P","fire","Wildfire","P",0.0818999999999201,NA
+"Mixed","F4P","78","","",1363,"P","fire","Wildfire","P",1.2266999999988,"Klamath Mountains"
+"Mixed","F4P","81","","",264,"P","fire","Wildfire","P",0.237599999999768,NA
+"Mixed","F4P","85","","",29130,"P","fire","Wildfire","P",26.2169999999744,NA
+"Mixed","ONP","01","","",2085,"NP","offset","Offset","N",1.87649999999817,"Coast Range"
+"Mixed","ONP","78","","",2989,"NP","offset","Offset","N",2.69009999999737,"Klamath Mountains"
+"Mixed","OP","78","","",1,"P","offset","Offset","P",0.000899999999999121,"Klamath Mountains"
+"Mixed","T1NP","01","other","Other",1,"NP","thin","Thinning","N",0.000899999999999121,"Coast Range"
+"Mixed","T1NP","08","other","Other",2,"NP","thin","Thinning","N",0.00179999999999824,"S. California Mountains"
+"Mixed","T1P","05","other","Other",1,"P","thin","Thinning","P",0.000899999999999121,"Sierra Nevada"
+"Mixed","T1P","06","other","Other",2,"P","thin","Thinning","P",0.00179999999999824,NA
+"Mixed","T1P","08","other","Other",60,"P","thin","Thinning","P",0.0539999999999473,"S. California Mountains"
+"Mixed","T1P","85","other","Other",2,"P","thin","Thinning","P",0.00179999999999824,NA
+"Mixed","T2NP","01","other","Other",256,"NP","thin","Thinning","N",0.230399999999775,"Coast Range"
+"Mixed","T2NP","01","thin","Thinning",4,"NP","thin","Thinning","N",0.00359999999999649,"Coast Range"
+"Mixed","T2NP","06","other","Other",17,"NP","thin","Thinning","N",0.0152999999999851,NA
+"Mixed","T2NP","78","other","Other",4,"NP","thin","Thinning","N",0.00359999999999649,"Klamath Mountains"
+"Mixed","T2P","08","thin","Thinning",5,"P","thin","Thinning","P",0.00449999999999561,"S. California Mountains"
+"Mixed","T3NP","01","clearcut","Clearcut",1704,"NP","thin","Thinning","N",1.5335999999985,"Coast Range"
+"Mixed","T3NP","01","other","Other",160,"NP","thin","Thinning","N",0.143999999999859,"Coast Range"
+"Mixed","T3NP","06","clearcut","Clearcut",26,"NP","thin","Thinning","N",0.0233999999999772,NA
+"Mixed","T3NP","06","other","Other",21,"NP","thin","Thinning","N",0.0188999999999815,NA
+"Mixed","T3NP","78","clearcut","Clearcut",6,"NP","thin","Thinning","N",0.00539999999999473,"Klamath Mountains"
+"Mixed","T3NP","78","other","Other",42,"NP","thin","Thinning","N",0.0377999999999631,"Klamath Mountains"
+"Mixed","T3P","01","clearcut","Clearcut",3,"P","thin","Thinning","P",0.00269999999999736,"Coast Range"
+"Mixed","T3P","01","other","Other",4,"P","thin","Thinning","P",0.00359999999999649,"Coast Range"
+"Mixed","T3P","78","clearcut","Clearcut",2,"P","thin","Thinning","P",0.00179999999999824,"Klamath Mountains"
+"Mixed","T3P","78","other","Other",1,"P","thin","Thinning","P",0.000899999999999121,"Klamath Mountains"
+"Mixed","UNP","","","",14,"NP","control","Undisturbed","N",0.0125999999999877,"Statewide"
+"Mixed","UNP","01","","",153531,"NP","control","Undisturbed","N",138.177899999865,"Coast Range"
+"Mixed","UNP","04","","",5,"NP","control","Undisturbed","N",0.00449999999999561,"Cascades"
+"Mixed","UNP","05","","",40858,"NP","control","Undisturbed","N",36.7721999999641,"Sierra Nevada"
+"Mixed","UNP","06","","",1393445,"NP","control","Undisturbed","N",1254.10049999878,NA
+"Mixed","UNP","07","","",2063,"NP","control","Undisturbed","N",1.85669999999819,NA
+"Mixed","UNP","08","","",50091,"NP","control","Undisturbed","N",45.081899999956,"S. California Mountains"
+"Mixed","UNP","14","","",3,"NP","control","Undisturbed","N",0.00269999999999736,NA
+"Mixed","UNP","78","","",88465,"NP","control","Undisturbed","N",79.6184999999223,"Klamath Mountains"
+"Mixed","UNP","81","","",26,"NP","control","Undisturbed","N",0.0233999999999772,NA
+"Mixed","UNP","85","","",60623,"NP","control","Undisturbed","N",54.5606999999467,NA
+"Mixed","UP","","","",2,"P","pa","Undisturbed","P",0.00179999999999824,"Statewide"
+"Mixed","UP","01","","",52729,"P","pa","Undisturbed","P",47.4560999999537,"Coast Range"
+"Mixed","UP","04","","",1,"P","pa","Undisturbed","P",0.000899999999999121,"Cascades"
+"Mixed","UP","05","","",12875,"P","pa","Undisturbed","P",11.5874999999887,"Sierra Nevada"
+"Mixed","UP","06","","",278720,"P","pa","Undisturbed","P",250.847999999755,NA
+"Mixed","UP","07","","",220,"P","pa","Undisturbed","P",0.197999999999807,NA
+"Mixed","UP","08","","",309141,"P","pa","Undisturbed","P",278.226899999728,"S. California Mountains"
+"Mixed","UP","14","","",4,"P","pa","Undisturbed","P",0.00359999999999649,NA
+"Mixed","UP","78","","",5596,"P","pa","Undisturbed","P",5.03639999999508,"Klamath Mountains"
+"Mixed","UP","81","","",65,"P","pa","Undisturbed","P",0.0584999999999429,NA
+"Mixed","UP","85","","",80228,"P","pa","Undisturbed","P",72.2051999999295,NA

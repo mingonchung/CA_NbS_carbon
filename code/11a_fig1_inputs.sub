@@ -1,0 +1,112 @@
+#!/bin/bash
+#SBATCH --job-name=ca_11a_fig1
+#SBATCH --partition=acpu
+#SBATCH --qos=cpu-normal
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=180G
+#SBATCH --time=06:00:00
+#SBATCH --array=1-3
+#SBATCH --output=/home/mich9173/log/11a_fig1_%A_%a.qlog
+
+
+# THE CONDA NOISE IS HARMLESS
+#
+# The module block prints "CondaError: Run 'conda init' before 'conda
+# deactivate'" twice before R starts. That is module purge and module load
+# arguing over an already-active environment. Nothing downstream is affected.
+#
+# WHAT THIS RUNS
+#
+# Three tasks, one per land cover class, then combine and check on an
+# interactive node. It reduces the 104 million pixel grid to small tables and
+# is the only part of stage 11 that needs Alpine. It does not depend on stage
+# 10.
+#
+#   task 1  Decid
+#   task 2  Everg
+#   task 3  Mixed
+#
+# INPUTS PER TASK
+#
+#   work/groups/groups_<lulc>.parquet                      stage 6a
+#   work/extract/static/ecoregion_l3/ecoregion_l3_<lulc>.parquet
+#                                                          stage 3d, or the
+#                                                          stage 4b table
+#   work/recode/events/events_thin_<lulc>.parquet          stage 5a
+#   meta/grid_reference.rds
+#
+# MEMORY. Task 2 is the whole cost. On 2026-11-14 it took 2 min 11 s at 17 GB,
+# so 180 GB is wide margin. If task 2 is killed, raise it rather than
+# subsampling, because a subsampled map is not a map.
+#
+# SUBMISSION
+#
+#   sbatch 11a_fig1_inputs.sub
+#
+# THEN COMBINE AND CHECK, on an interactive node. They read small part files.
+#
+#   Rscript $HOME/11a_fig1_inputs.R combine
+#   Rscript $HOME/11a_fig1_inputs.R check
+#
+# check compares against meta/rev1_backup and the stage 9a units on
+# /projects. Back up the Revision 1 meta files before the first combine, since
+# combine overwrites them.
+#
+# OUTPUTS, all in /projects/mich9173/CA_carbon/meta/
+#
+#   fig1_composition.csv    forest type by ecoregion and ownership, Figure 1A
+#   fig1_disturbance.csv    disturbance category by ecoregion and ownership
+#   fig1_group_counts.csv   class, analysis group, ecoregion, and for forest
+#                           management thin_class and mgmt_class, Figure 1B
+#   fig1_class_shares.csv   forest management and class shares the text quotes
+#   figS1_map.csv.gz        modal analysis group per 990 m cell, Revision 1 map
+#   figS1_map_mgmt.csv.gz   modal class with T1 to T3 merged, Figure S1
+#   fig1_checks.csv         check mode results
+#
+#   scp mich9173@login.rc.colorado.edu:/projects/mich9173/CA_carbon/meta/fig1_group_counts.csv .
+#   scp mich9173@login.rc.colorado.edu:/projects/mich9173/CA_carbon/meta/fig1_class_shares.csv .
+#   scp mich9173@login.rc.colorado.edu:/projects/mich9173/CA_carbon/meta/figS1_map_mgmt.csv.gz .
+#
+# RERUNNING. A class with all three part files present is skipped.
+#
+#   sbatch --export=ALL,CA_OVERWRITE=1 --array=2 11a_fig1_inputs.sub
+#
+# THE COARSENING FACTOR lives in ca_config.R section 0.16 as
+# ca_fig$coarsen_factor. It is 33 cells, or 990 m. Changing it changes the map
+# resolution and nothing else, and requires rerunning the array because the
+# coarse cell index is computed in the task.
+
+module purge
+module load "${CA_CONDA_MODULE:-anaconda}" 2>/dev/null || \
+  echo "Module load skipped, falling back to a direct conda.sh source"
+
+if ! command -v conda >/dev/null 2>&1; then
+  for CONDA_HOME in "$HOME/miniconda3" "$HOME/anaconda3" "$HOME/miniforge3" \
+                    "$HOME/mambaforge" /curc/sw/anaconda3/latest; do
+    if [ -f "$CONDA_HOME/etc/profile.d/conda.sh" ]; then
+      source "$CONDA_HOME/etc/profile.d/conda.sh"
+      break
+    fi
+  done
+fi
+
+command -v conda >/dev/null 2>&1 || {
+  echo "conda not found. Run 'module -t avail' and 'conda info --base' on a"
+  echo "login node and set CA_CONDA_MODULE or add the base path above."
+  exit 1
+}
+
+source "$(conda info --base)/etc/profile.d/conda.sh"
+conda activate MC0617
+
+command -v Rscript >/dev/null 2>&1 || {
+  echo "Rscript not on PATH after activating MC0617"
+  exit 1
+}
+
+export CA_ARCHIVE=/projects/mich9173/CA_carbon
+export CA_SCRATCH=/scratch/alpine/mich9173/CA_carbon
+
+Rscript "$HOME/11a_fig1_inputs.R" ${CA_MODE:-run}
