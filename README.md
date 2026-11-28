@@ -4,7 +4,7 @@ Code and derived data for Chung et al., "Protecting carbon stocks does not susta
 
 Statistical matching and difference-in-differences estimates of carbon additionality and durability for protected areas (PAs), forest offsets, forest management (thinning and clearcutting), and wildfire in California forests, 1990–2025, at 30 m resolution.
 
-Version 2.1.0 reproduces Revision 2 of the manuscript. Version 2.0.0 (DOI 10.5281/zenodo.23026018) holds the code for Revision 1. Version 1.0.0 (tag `v.1.0.0`, DOI 10.5281/zenodo.17665766) holds the code for the original submission.
+Version 2.1.0 (DOI 10.5281/zenodo.24618241) reproduces Revision 2 of the manuscript. Version 2.0.0 (DOI 10.5281/zenodo.23026018) holds the code for Revision 1. Version 1.0.0 (tag `v.1.0.0`, DOI 10.5281/zenodo.17665767) holds the code for the original submission. The concept DOI 10.5281/zenodo.17665766 resolves to the latest version.
 
 ## Changes from version 2.0.0
 
